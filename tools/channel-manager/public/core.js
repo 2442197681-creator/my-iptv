@@ -15,8 +15,8 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
 
-  /** 六大分类（顺序即界面展示顺序） */
-  var CATEGORIES = ['央视', '卫视', '港澳台', '新闻', '体育', '轮播'];
+  /** 分类（顺序即界面展示顺序） */
+  var CATEGORIES = ['央视', '卫视', '港澳台', '海外', '新闻', '体育', '轮播'];
   /** 兜底分类 */
   var OTHER = '其他';
   /** 界面上的全部归类 */
@@ -24,10 +24,11 @@
 
   /**
    * 关键词匹配优先级（与界面展示顺序不同）：
-   * 港澳台 > 央视 > 卫视 > 体育 > 新闻 > 轮播 > 其他
-   * 有意为之：CCTV-5 应归「央视」不是「体育」；凤凰卫视应归「港澳台」不是「卫视」。
+   * 港澳台 > 央视 > 卫视 > 体育 > 海外 > 新闻 > 轮播 > 其他
+   * 有意为之：CCTV-5 应归「央视」不是「体育」；凤凰卫视应归「港澳台」不是「卫视」；
+   * BBC News 这类带 news 的外国台应归「海外」不是「新闻」。
    */
-  var PRIORITY = ['港澳台', '央视', '卫视', '体育', '新闻', '轮播'];
+  var PRIORITY = ['港澳台', '央视', '卫视', '体育', '海外', '新闻', '轮播'];
 
   /**
    * 关键词表（中英双语：仓库 streams/cn.m3u 里大量频道名是英文）
@@ -48,6 +49,35 @@
       'cctv', 'cgtn', 'cetv', '央视', '央視', '中央电视', '中央電視', '中国电视', '中國電視'
     ],
     卫视: ['卫视', '衛視'],
+    海外: [
+      // 国家 / 地区（中文，含繁体）
+      '美国', '美國', '英国', '英國', '日本', '韩国', '韓國', '朝鲜', '朝鮮',
+      '新加坡', '马来西亚', '馬來西亞', '泰国', '泰國', '越南', '印度', '印尼',
+      '菲律宾', '菲律賓', '俄罗斯', '俄羅斯', '法国', '法國', '德国', '德國',
+      '意大利', '西班牙', '葡萄牙', '荷兰', '荷蘭', '瑞士', '瑞典', '挪威',
+      '芬兰', '芬蘭', '丹麦', '丹麥', '波兰', '波蘭', '土耳其', '以色列',
+      '阿联酋', '阿聯酋', '沙特', '巴西', '阿根廷', '墨西哥', '加拿大',
+      '澳大利亚', '澳洲', '新西兰', '新西蘭', '埃及', '南非', '乌克兰', '烏克蘭',
+      '希腊', '希臘', '奥地利', '奧地利', '比利时', '比利時', '爱尔兰', '愛爾蘭',
+      '巴基斯坦', '孟加拉', '斯里兰卡', '尼泊尔', '柬埔寨', '老挝', '缅甸', '緬甸',
+      '哈萨克', '欧洲', '歐洲', '北美', '南美', '中东', '中東', '拉美', '非洲',
+      // 国家 / 城市（英文）
+      'united states', 'america', 'american', 'usa', ' u.s.', 'britain', 'british',
+      'england', 'london', 'japan', 'japanese', 'tokyo', 'korea', 'korean', 'seoul',
+      'singapore', 'malaysia', 'thailand', 'thai ', 'vietnam', 'india', 'indian',
+      'indonesia', 'philippines', 'russia', 'russian', 'moscow', 'france', 'french',
+      'paris', 'germany', 'german', 'italy', 'italian', 'spain', 'spanish', 'portugal',
+      'netherlands', 'holland', 'switzerland', 'sweden', 'norway', 'finland', 'denmark',
+      'poland', 'turkey', 'israel', 'uae', 'saudi', 'brazil', 'argentina', 'mexico',
+      'canada', 'australia', 'sydney', 'new zealand', 'egypt', 'south africa',
+      'ukraine', 'greece', 'austria', 'belgium', 'ireland', 'pakistan', 'bangladesh',
+      'nepal', 'cambodia', 'myanmar', 'kazakh', 'european', 'europe',
+      // 常见国际频道品牌
+      'cnn', 'bbc', 'nhk', 'kbs', 'sbs', 'mbc', 'ebs', 'jtbc', 'ytn', 'mnet',
+      'arirang', 'tv asahi', 'fuji tv', 'wowow', 'abc', 'nbc', 'cbs', 'fox',
+      'sky news', 'euronews', 'france 24', 'deutsche welle', 'al jazeera',
+      'aljazeera', 'bloomberg', 'cnbc', 'msnbc', 'pbs', 'c-span', 'trt', 'overseas'
+    ],
     体育: [
       '体育', '體育', '足球', '篮球', '籃球', 'nba', 'cba', '英超', '西甲', '意甲', '德甲',
       '法甲', '欧冠', '歐冠', '中超', '亚冠', '亞冠', '网球', '網球', '高尔夫', '高爾夫',
