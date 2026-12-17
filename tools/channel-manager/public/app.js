@@ -8,8 +8,33 @@
   var CORE = window.IPTVCore;
   var CATS = CORE.CATEGORIES;
   var OTHER = CORE.OTHER;
-  var ALL = CORE.ALL_CATEGORIES;
   var STORE_KEY = 'iptv-manager-v1';
+  var CUSTOM_KEY = 'iptv-manager-custom-cats';
+
+  // 自定义分组：用户自己新建的分类名，随浏览器缓存一起保存
+  var customCats = [];
+  try {
+    var storedCats = JSON.parse(localStorage.getItem(CUSTOM_KEY) || '[]');
+    if (Array.isArray(storedCats)) {
+      customCats = storedCats.filter(function (c) { return typeof c === 'string' && c; });
+    }
+  } catch (e) { customCats = []; }
+
+  function saveCustomCats() {
+    try { localStorage.setItem(CUSTOM_KEY, JSON.stringify(customCats)); } catch (e) {}
+  }
+
+  // 固定分类 + 自定义分组 + 其他（频道里出现过的分类名也一并列出，避免丢分组）
+  function allCats() {
+    var out = CATS.slice();
+    function push(c) {
+      if (c && c !== OTHER && out.indexOf(c) < 0) out.push(c);
+    }
+    customCats.forEach(push);
+    state.channels.forEach(function (ch) { push(ch.category); });
+    out.push(OTHER);
+    return out;
+  }
 
   var CAT_COLORS = {
     央视: '#ef4444',
@@ -71,7 +96,7 @@
   function catColor(cat) { return CAT_COLORS[cat] || CAT_COLORS[OTHER]; }
 
   function categoryOptions(selected) {
-    return ALL.map(function (c) {
+    return allCats().map(function (c) {
       return '<option value="' + esc(c) + '"' + (c === selected ? ' selected' : '') + '>' + esc(c) + '</option>';
     }).join('');
   }
@@ -109,18 +134,35 @@
   function renderCategories() {
     var counts = CORE.countByCategory(state.channels);
     var total = state.channels.length;
-    var list = ['全部'].concat(ALL);
+    var list = ['全部'].concat(allCats());
     $('catList').innerHTML = list.map(function (cat) {
       var count = cat === '全部' ? total : (counts[cat] || 0);
       var active = state.filter === cat ? ' active' : '';
       var dot = cat === '全部' ? '#64748b' : catColor(cat);
+      var isCustom = customCats.indexOf(cat) >= 0;
+      var del = (isCustom && cat !== '全部')
+        ? '<button class="cat-del" data-cat="' + esc(cat) + '" title="删除这个分组">×</button>'
+        : '';
       return '' +
         '<li class="cat-item' + active + '" data-cat="' + esc(cat) + '">' +
           '<span class="cat-dot" style="background:' + dot + '"></span>' +
           '<span class="cat-name">' + esc(cat) + '</span>' +
           '<span class="cat-count">' + count + '</span>' +
+          del +
         '</li>';
     }).join('');
+  }
+
+  // 批量移动下拉：固定分类 + 自定义分组
+  function renderBulkOptions() {
+    var sel = $('bulkCategory');
+    if (!sel) return;
+    var keep = sel.value;
+    var cats = allCats();
+    sel.innerHTML = '<option value="">移动到分类…</option>' + cats.map(function (c) {
+      return '<option value="' + esc(c) + '">' + esc(c) + '</option>';
+    }).join('');
+    sel.value = cats.indexOf(keep) >= 0 ? keep : '';
   }
 
   function renderStats() {
@@ -231,6 +273,7 @@
     renderStats();
     renderSources();
     renderList();
+    renderBulkOptions();
   }
 
   // ---------------------------------------------------------------- 频道操作
@@ -464,7 +507,7 @@
 
   function renderExportCats() {
     var counts = CORE.countByCategory(state.channels);
-    $('exportCats').innerHTML = ALL.map(function (cat) {
+    $('exportCats').innerHTML = allCats().map(function (cat) {
       return '<label class="cat-check">' +
         '<input type="checkbox" value="' + esc(cat) + '" checked>' +
         '<span style="color:' + catColor(cat) + '">●</span>' +
@@ -685,12 +728,41 @@
       importRepoFile(btn.getAttribute('data-repo-file'));
     });
 
-    // 分类筛选
+    // 分类筛选（含自定义分组的删除）
     $('catList').addEventListener('click', function (e) {
+      var del = e.target.closest('.cat-del');
+      if (del) {
+        e.stopPropagation();
+        var name = del.getAttribute('data-cat');
+        var n = state.channels.filter(function (c) { return c.category === name; }).length;
+        if (!window.confirm('删除分组「' + name + '」？\n该分组下的 ' + n + ' 个频道会移回「其他」，频道本身不会被删除。')) return;
+        state.channels.forEach(function (c) { if (c.category === name) c.category = OTHER; });
+        customCats = customCats.filter(function (c) { return c !== name; });
+        saveCustomCats();
+        if (state.filter === name) state.filter = '全部';
+        save();
+        renderAll();
+        toast('已删除分组「' + name + '」', 'ok');
+        return;
+      }
       var item = e.target.closest('.cat-item');
       if (!item) return;
       state.filter = item.getAttribute('data-cat');
       renderAll();
+    });
+
+    // 新建分组
+    $('btnNewCat').addEventListener('click', function () {
+      var name = window.prompt('新分组名称（例如：电影、少儿、地方台）：', '');
+      if (name == null) return;
+      name = String(name).trim();
+      if (!name) { toast('名称不能为空', 'warn'); return; }
+      if (name.length > 20) { toast('名称最多 20 个字', 'warn'); return; }
+      if (allCats().indexOf(name) >= 0) { toast('已经有「' + name + '」这个分组了', 'warn'); return; }
+      customCats.push(name);
+      saveCustomCats();
+      renderAll();
+      toast('已新建分组「' + name + '」：勾选频道后用「移动到分类」放进去', 'ok');
     });
 
     // 搜索

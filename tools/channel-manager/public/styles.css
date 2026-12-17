@@ -124,7 +124,28 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .panel-title {
   margin: 0 0 10px; font-size: 12px; font-weight: 600;
   letter-spacing: .8px; text-transform: uppercase; color: var(--text-faint);
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
 }
+
+/* 新建分组按钮 */
+.cat-add {
+  flex: none; cursor: pointer;
+  font: inherit; font-size: 11px; letter-spacing: 0;
+  text-transform: none; color: var(--accent);
+  background: rgba(34, 211, 238, .10);
+  border: 1px solid rgba(34, 211, 238, .28);
+  border-radius: 6px; padding: 3px 8px;
+  transition: background .15s, border-color .15s;
+}
+.cat-add:hover { background: rgba(34, 211, 238, .18); border-color: rgba(34, 211, 238, .5); }
+
+/* 自定义分组的删除按钮 */
+.cat-del {
+  flex: none; cursor: pointer; line-height: 1;
+  font-size: 14px; color: var(--text-faint);
+  background: transparent; border: 0; padding: 0 2px; border-radius: 4px;
+}
+.cat-del:hover { color: #f87171; background: rgba(248, 113, 113, .12); }
 
 /* 分类列表 */
 .cat-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
