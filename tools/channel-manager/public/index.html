@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPTV 直播源管理台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322d3ee'/%3E%3Ctext x='16' y='22' font-size='13' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23071018'%3EM3U%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">M3U</div>
+    <div class="brand-text">
+      <h1>IPTV 直播源管理台</h1>
+      <p>导入 · 自动分类 · 标准导出</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span id="serverBadge" class="badge badge-muted">检测本地服务…</span>
+    <button class="btn" id="btnImport" type="button">导入直播源</button>
+    <button class="btn btn-primary" id="btnExport" type="button">导出 M3U</button>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <section class="panel">
+      <h2 class="panel-title">频道分类</h2>
+      <ul class="cat-list" id="catList"></ul>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel-title">概览</h2>
+      <dl class="stat-grid">
+        <div><dt>频道总数</dt><dd id="statTotal">0</dd></div>
+        <div><dt>重复地址</dt><dd id="statDup">0</dd></div>
+        <div><dt>地址异常</dt><dd id="statBad">0</dd></div>
+        <div><dt>数据源</dt><dd id="statSrc">0</dd></div>
+      </dl>
+    </section>
+
+    <section class="panel panel-grow">
+      <h2 class="panel-title">已导入数据源</h2>
+      <ul class="source-list" id="sourceList"></ul>
+      <p class="hint" id="sourceHint">还没有导入任何直播源。</p>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel-title">数据</h2>
+      <div class="side-actions">
+        <button class="btn btn-ghost" id="btnLoadSample" type="button">载入示例源</button>
+        <button class="btn btn-ghost" id="btnClearAll" type="button">清空全部</button>
+      </div>
+    </section>
+  </aside>
+
+  <section class="content">
+    <div class="toolbar">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search" placeholder="搜索频道名称、分组或地址…" autocomplete="off">
+      </div>
+      <div class="bulk" id="bulkBar">
+        <span class="bulk-count" id="bulkCount">未选择</span>
+        <select id="bulkCategory" class="select select-sm" title="把选中的频道移动到分类">
+          <option value="">移动到分类…</option>
+        </select>
+        <button class="btn btn-sm" id="btnBulkDelete" type="button">删除选中</button>
+        <button class="btn btn-sm btn-ghost" id="btnDedup" type="button">移除重复项</button>
+      </div>
+    </div>
+
+    <div class="table-head">
+      <input type="checkbox" id="checkAll" class="ch-check" title="全选当前列表">
+      <span class="th-idx">#</span>
+      <span class="th-name">频道名称</span>
+      <span class="th-cat">分类</span>
+      <span class="th-group">原始分组</span>
+      <span class="th-url">直播地址</span>
+      <span class="th-act">操作</span>
+    </div>
+
+    <div class="table-body" id="channelList"></div>
+
+    <div class="empty" id="emptyState">
+      <p class="empty-title">还没有频道</p>
+      <p class="empty-sub">导入本地 M3U / M3U8 文件，或粘贴订阅链接开始。解析完成后会自动分类。</p>
+      <button class="btn btn-primary" id="btnEmptyImport" type="button">导入直播源</button>
+    </div>
+  </section>
+</main>
+
+<!-- 导入 -->
+<div class="modal" id="importModal" aria-hidden="true">
+  <div class="modal-card">
+    <header class="modal-head">
+      <h3>导入直播源</h3>
+      <button class="icon-btn" data-close="importModal" type="button">×</button>
+    </header>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="file" type="button">本地文件</button>
+      <button class="tab" data-tab="url" type="button">订阅链接</button>
+      <button class="tab" data-tab="repo" type="button">仓库源</button>
+    </div>
+
+    <div class="tab-pane" data-pane="file">
+      <div class="dropzone" id="dropzone">
+        <p class="dz-main">把 .m3u / .m3u8 文件拖到这里</p>
+        <p class="dz-sub">支持一次选择多个文件，导入时自动合并</p>
+        <button class="btn" id="btnPickFiles" type="button">选择文件</button>
+        <input type="file" id="fileInput" accept=".m3u,.m3u8,.txt,text/plain" multiple hidden>
+      </div>
+    </div>
+
+    <div class="tab-pane hidden" data-pane="url">
+      <label class="field">
+        <span class="field-label">M3U / M3U8 订阅链接（每行一个）</span>
+        <textarea id="urlInput" rows="5" spellcheck="false"
+          placeholder="https://raw.githubusercontent.com/用户名/仓库/main/playlist.m3u&#10;https://example.com/live/live.m3u8"></textarea>
+      </label>
+      <p class="hint">GitHub 的 blob 网页地址会自动转换成 raw 原始文件地址；读取失败会显示具体原因。</p>
+    </div>
+
+    <div class="tab-pane hidden" data-pane="repo">
+      <div class="repo-head">
+        <input id="repoSearch" type="search" placeholder="筛选文件名，例如 cn" autocomplete="off">
+        <button class="btn btn-sm" id="repoRefresh" type="button">刷新</button>
+      </div>
+      <p class="hint" id="repoHint">正在读取仓库 streams 目录…</p>
+      <ul class="repo-list" id="repoList"></ul>
+    </div>
+
+    <label class="check-row">
+      <input type="checkbox" id="autoDedup" checked>
+      <span>导入时跳过已在列表中的重复地址</span>
+    </label>
+
+    <div class="modal-log" id="importLog"></div>
+
+    <footer class="modal-foot">
+      <button class="btn btn-ghost" data-close="importModal" type="button">取消</button>
+      <button class="btn btn-primary" id="btnDoImport" type="button">开始导入</button>
+    </footer>
+  </div>
+</div>
+
+<!-- 导出 -->
+<div class="modal" id="exportModal" aria-hidden="true">
+  <div class="modal-card">
+    <header class="modal-head">
+      <h3>导出 M3U</h3>
+      <button class="icon-btn" data-close="exportModal" type="button">×</button>
+    </header>
+
+    <div class="field">
+      <span class="field-label">包含的分类</span>
+      <div class="cat-checks" id="exportCats"></div>
+    </div>
+
+    <label class="field">
+      <span class="field-label">文件名</span>
+      <input id="exportName" type="text" value="playlist.m3u" spellcheck="false">
+    </label>
+
+    <div class="export-meta">
+      <span>将导出 <b id="exportCount">0</b> 个频道</span>
+      <span>编码 UTF-8 无 BOM · 换行 LF</span>
+    </div>
+
+    <div class="modal-log" id="exportLog"></div>
+
+    <footer class="modal-foot">
+      <button class="btn btn-ghost" data-close="exportModal" type="button">取消</button>
+      <button class="btn" id="btnSaveDisk" type="button" title="写入项目 data 目录，方便提交到 GitHub">保存到 data 目录</button>
+      <button class="btn btn-primary" id="btnDownload" type="button">下载 M3U 文件</button>
+    </footer>
+  </div>
+</div>
+
+<div class="toasts" id="toasts"></div>
+
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

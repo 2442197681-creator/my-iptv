@@ -1,0 +1,53 @@
+#EXTM3U url-tvg="http://example.invalid/epg.xml"
+# 示例直播源 · 仅用于测试解析、分类与导出
+# 这里所有地址都是 example.invalid 占位地址，不代表可以播放，也不是任何真实直播源
+#EXTINF:-1 tvg-id="cctv1" tvg-name="CCTV-1" tvg-logo="http://example.invalid/logo/cctv1.png" group-title="央视",CCTV-1 综合
+http://example.invalid/live/cctv1/index.m3u8
+
+#EXTINF:-1 tvg-id="cctv5" tvg-name="CCTV-5" group-title="央视",CCTV-5 体育
+http://example.invalid/live/cctv5/index.m3u8
+
+#EXTINF:-1 group-title="央视",CCTV-13 新闻
+http://example.invalid/live/cctv13/index.m3u8
+
+# 下面是卫视分组，注意 group-title 写的是「卫视频道」
+#EXTINF:-1 group-title="卫视频道",湖南卫视
+http://example.invalid/live/hunan/index.m3u8
+
+#EXTINF:-1 group-title="卫视频道",东方卫视
+http://example.invalid/live/dongfang/index.m3u8
+
+#EXTINF:-1 group-title="港澳台",凤凰卫视中文台
+http://example.invalid/live/phoenix/index.m3u8
+
+# EXTGRP 写法（没有 group-title 属性时也应生效）
+#EXTINF:-1,翡翠台
+#EXTGRP:香港
+http://example.invalid/live/tvb-jade/index.m3u8
+
+#EXTINF:-1,东森新闻
+http://example.invalid/live/ettoday/index.m3u8
+
+#EXTINF:-1,新闻综合频道
+http://example.invalid/live/news-zh/index.m3u8
+
+#EXTINF:-1 group-title="体育",五星体育
+http://example.invalid/live/wuxing-sports/index.m3u8
+
+#EXTINF:-1 group-title="轮播",电影轮播 1
+http://example.invalid/live/movie-loop-1/index.m3u8
+
+# 没有 group-title、名称里也没有任何关键词 → 应归入「其他」
+#EXTINF:-1,某地方综合频道
+http://example.invalid/live/local-misc/index.m3u8
+
+# 与第 1 条地址完全相同，用来测试重复识别
+#EXTINF:-1,重复的 CCTV-1
+http://example.invalid/live/cctv1/index.m3u8
+
+# 带播放参数的地址，导出时必须原样保留
+#EXTINF:-1,澳门莲花卫视
+http://example.invalid/live/lotus/index.m3u8|User-Agent=VLC/3.0
+
+#EXTINF:-1,星空卫视
+http://example.invalid/live/startv/index.m3u8

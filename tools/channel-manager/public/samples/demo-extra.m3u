@@ -1,0 +1,30 @@
+#EXTM3U
+
+# 第二个示例文件：故意省略大量属性，并包含跨文件重复频道
+#EXTINF:-1,江苏卫视
+http://example.invalid/live/jiangsu/index.m3u8
+
+#EXTINF:-1 tvg-logo="http://example.invalid/logo/cctv6.png",CCTV-6 电影
+http://example.invalid/live/cctv6/index.m3u8
+
+#EXTINF:-1,广东体育
+http://example.invalid/live/gdtv-sports/index.m3u8
+
+#EXTINF:-1 group-title="轮播",动漫轮播
+http://example.invalid/live/anime-loop/index.m3u8
+
+#EXTINF:-1,凤凰资讯台
+http://example.invalid/live/phoenix-info/index.m3u8
+
+#EXTINF:-1,中天新闻
+http://example.invalid/live/ctitv-news/index.m3u8
+
+# 与 demo-local.m3u 的 CCTV-1 地址重复，用于验证跨文件判重
+#EXTINF:-1,CCTV-1（第二个文件）
+http://example.invalid/live/cctv1/index.m3u8
+
+# 只有 #EXTINF 没有地址，应产生一条格式提示而不是崩溃
+#EXTINF:-1,只有信息行的频道
+
+#EXTINF:-1,城市体育频道
+http://example.invalid/live/city-sports/index.m3u8
