@@ -4463,3 +4463,19 @@ https://vd4.bdstatic.com/mda-skqaewvqyx7p82ca/1080p/cae_h264/1795594116159002900
 https://txmov2.a.kwimgs.com/ksc1/O0Yr1C0Tjds1FooAWfMynlMFDioXZqoXnmef6U9kQfALDBnHseMu4wFtkgwTq3j8syZfJf9mo3NcbvtFZNXPtUjSG5Hl74nJtCvx6r5-50HwHkkXlK9k8rW95WUcZdHfpYe4qg3u6Ojb-hJQtlbe32B2TH1Ku8ONFG0F9L9p25wOeWueoI5EAyHTGOwhSE-T.mp4
 #EXTINF:-1 tvg-name="蛇形杀手" group-title="电影",蛇形杀手
 https://vd3.bdstatic.com/mda-skr82v0u1zmbzdfc/360p/bd265_cae_roi_v8591/1795680732534586682/mda-skr82v0u1zmbzdfc.mp4
+#EXTINF:-1 group-title="地方台",广州综合
+http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
+#EXTINF:-1 group-title="地方台",广州南国都市
+http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
+#EXTINF:-1 group-title="地方台",泰州-1
+http://stream1.mytaizhou.net/xwzhnew/playlist.m3u8
+#EXTINF:-1 group-title="地方台",泰州-2
+http://stream1.mytaizhou.net/jjshnew/playlist.m3u8
+#EXTINF:-1 group-title="地方台",泰州-3
+http://stream1.mytaizhou.net/ysylnew/playlist.m3u8
+#EXTINF:-1 group-title="地方台",盐城新闻综合
+https://live1yc.0515yc.cn/ycyt01/sd/live.m3u8
+#EXTINF:-1 group-title="地方台",盐城城市公共
+https://live1yc.0515yc.cn/ycet02/sd/live.m3u8
+#EXTINF:-1 group-title="地方台",盐城法制生活
+https://live1yc.0515yc.cn/ycst03/sd/live.m3u8
