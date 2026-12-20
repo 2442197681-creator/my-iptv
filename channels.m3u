@@ -4687,6 +4687,38 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 group-title="港澳台备用",Now TVRock
 https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="港澳台备用",HOY TV
+https://cdn.qd.je/163189/hoy
+#EXTINF:-1 group-title="港澳台备用",HOY资讯台
+https://cdn.qd.je/163189/hoy78
+#EXTINF:-1 group-title="港澳台备用",NOW新闻台
+https://cdn.qd.je/163189/now
+#EXTINF:-1 group-title="港澳台备用",RTHK 31备用
+https://cdn.qd.je/163189/rthk31
+#EXTINF:-1 group-title="港澳台备用",RTHK 32备用
+https://cdn.qd.je/163189/rthk32
+#EXTINF:-1 group-title="港澳台备用",广东珠江备用
+https://cdn.qd.je/163189/gdzj
+#EXTINF:-1 group-title="港澳台备用",五星体育备用
+https://cdn.qd.je/163189/wxty
+#EXTINF:-1 group-title="港澳台备用",龙华电影备用
+https://cdn.qd.je/163189/lhdy
+#EXTINF:-1 group-title="港澳台备用",龙华经典备用
+https://cdn.qd.je/163189/lhjd
+#EXTINF:-1 group-title="港澳台备用",龙华偶像备用
+https://cdn.qd.je/163189/lhox
+#EXTINF:-1 group-title="港澳台备用",龙华日韩备用
+https://cdn.qd.je/163189/lhrh
+#EXTINF:-1 group-title="港澳台备用",龙华戏剧
+https://cdn.qd.je/163189/lhxj
+#EXTINF:-1 group-title="港澳台备用",龙华洋片
+https://cdn.qd.je/163189/lhyp
+#EXTINF:-1 group-title="港澳台备用",龙华卡通备用
+https://cdn.qd.je/163189/lhkt
+#EXTINF:-1 group-title="港澳台备用",海峡卫视备用
+https://cdn.qd.je/163189/hxws2
+#EXTINF:-1 group-title="港澳台备用",CCTV16备用
+https://cdn.qd.je/163189/cctv16
 #EXTINF:-1 tvg-name="CCTV5+体育赛事" group-title="央视",CCTV5+体育赛事
 http://internet-wlan.cn:10001/udp/233.18.204.67:5140
 #EXTINF:-1 tvg-name="CCTV6电影" group-title="央视",CCTV6电影
