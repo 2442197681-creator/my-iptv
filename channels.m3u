@@ -4777,3 +4777,277 @@ http://internet-wlan.cn:10001/udp/233.18.204.13:5140
 http://internet-wlan.cn:10001/udp/233.18.204.42:5140
 #EXTINF:-1 tvg-name="纪实人文" group-title="地方台",纪实人文
 http://internet-wlan.cn:10001/udp/233.18.204.47:5140
+#EXTINF:-1 group-title="港澳台备用",CNA（备用）
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
+#EXTINF:-1 group-title="港澳台备用",GOOD2（备用）
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
+#EXTINF:-1 group-title="港澳台备用",GOODTV（备用）
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
+#EXTINF:-1 group-title="港澳台备用",HISTORY（备用）
+http://37.27.111.214:8080/live/27/hls.m3u8
+#EXTINF:-1 group-title="港澳台备用",J2台（备用）
+http://bziyunshao.synology.me:8890/bysid/82
+#EXTINF:-1 group-title="港澳台备用",TVBS亚洲（备用）
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
+#EXTINF:-1 group-title="港澳台备用",TVBS新聞（备用）
+http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv072
+#EXTINF:-1 group-title="港澳台备用",TVBS欢乐（备用）
+http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv068
+#EXTINF:-1 group-title="港澳台备用",ViuTV（备用）
+http://bziyunshao.synology.me:8889/bysid/99
+#EXTINF:-1 group-title="港澳台备用",东森戏剧（备用）
+https://smt.1678520.xyz/163189/dsxj
+#EXTINF:-1 group-title="港澳台备用",东森超视（备用）
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 group-title="港澳台备用",东莞新闻综合（备用）
+https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
+#EXTINF:-1 group-title="港澳台备用",中視新聞HD（备用）
+http://220.135.64.124:5050/of-4gtv-4gtv074/index.m3u8?proxy=true
+#EXTINF:-1 group-title="港澳台备用",亚洲新闻（备用）
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
+#EXTINF:-1 group-title="港澳台备用",人间卫视（备用）
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
+#EXTINF:-1 group-title="港澳台备用",凤凰中文（备用）
+http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+#EXTINF:-1 group-title="港澳台备用",凤凰资讯（备用）
+http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+#EXTINF:-1 group-title="港澳台备用",凤凰香港（备用）
+http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+#EXTINF:-1 group-title="港澳台备用",华藏卫视（备用）
+https://5ddce30eb4b55.streamlock.net/HZTV/HZTV/playlist.m3u8
+#EXTINF:-1 group-title="港澳台备用",台湾|唯心WXTV2（备用）
+http://61.216.67.119:1935/wxtv/wxtv.stream/playlist.m3u8
+#EXTINF:-1 group-title="港澳台备用",唯心（备用）
+https://5ddce30eb4b55.streamlock.net/wxtv/wxtvnow.stream/playlist.m3u8
+#EXTINF:-1 group-title="港澳台备用",新加坡CNA（备用）
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 group-title="港澳台备用",新加坡中文台（备用）
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
+#EXTINF:-1 group-title="港澳台备用",明珠台（备用）
+http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="港澳台备用",有线新闻（备用）
+http://cm61-10-2-143.hkcable.com.hk/live_freedirect/hd110_h.live/playlist.m3u8
+#EXTINF:-1 group-title="港澳台备用",無綫新聞台（备用）
+http://bziyunshao.synology.me:8890/bysid/83
+#EXTINF:-1 group-title="港澳台备用",無綫財經（备用）
+http://bziyunshao.synology.me:8890/bysid/85
+#EXTINF:-1 group-title="港澳台备用",环球电视（备用）
+http://utv1.hqtvzb.com:9999/hls/world.m3u8
+#EXTINF:-1 group-title="港澳台备用",生命电视（备用）
+https://5ddce30eb4b55.streamlock.net/lifetv/lifetv.stream/playlist.m3u8
+#EXTINF:-1 group-title="港澳台备用",纬来电影台（备用）
+https://smt.1678520.xyz/163189/wldy
+#EXTINF:-1 group-title="港澳台备用",翡翠台（备用）
+http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="港澳台备用",華視新聞（备用）
+http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
+#EXTINF:-1 group-title="卫视备用",三沙卫视（备用）
+http://183.237.71.182:40000/hls/59/index.m3u8
+#EXTINF:-1 group-title="卫视备用",东南卫视（备用）
+http://183.237.71.182:40000/hls/38/index.m3u8
+#EXTINF:-1 group-title="卫视备用",东方卫视（备用）
+http://183.237.71.182:40000/hls/22/index.m3u8
+#EXTINF:-1 group-title="卫视备用",云南卫视（备用）
+http://183.237.71.182:40000/hls/35/index.m3u8
+#EXTINF:-1 group-title="卫视备用",优漫卡通（备用）
+http://183.237.71.182:40000/hls/58/index.m3u8
+#EXTINF:-1 group-title="卫视备用",兵团卫视（备用）
+http://183.237.71.182:40000/hls/50/index.m3u8
+#EXTINF:-1 group-title="卫视备用",内蒙古卫视（备用）
+http://183.237.71.182:40000/hls/43/index.m3u8
+#EXTINF:-1 group-title="卫视备用",北京卫视（备用）
+http://183.237.71.182:40000/hls/24/index.m3u8
+#EXTINF:-1 group-title="卫视备用",卡酷动画（备用）
+http://183.237.71.182:40000/hls/51/index.m3u8
+#EXTINF:-1 group-title="卫视备用",厦门卫视（备用）
+http://183.237.71.182:40000/hls/57/index.m3u8
+#EXTINF:-1 group-title="卫视备用",吉林卫视（备用）
+http://183.237.71.182:40000/hls/40/index.m3u8
+#EXTINF:-1 group-title="卫视备用",吉林延边卫视（备用）
+http://183.237.71.182:40000/hls/60/index.m3u8
+#EXTINF:-1 group-title="卫视备用",嘉佳卡通（备用）
+http://183.237.71.182:40000/hls/72/index.m3u8
+#EXTINF:-1 group-title="卫视备用",四川卫视（备用）
+http://183.237.71.182:40000/hls/33/index.m3u8
+#EXTINF:-1 group-title="卫视备用",大湾区卫视（备用）
+http://183.237.71.182:40000/hls/69/index.m3u8
+#EXTINF:-1 group-title="卫视备用",天津卫视（备用）
+http://183.237.71.182:40000/hls/25/index.m3u8
+#EXTINF:-1 group-title="卫视备用",宁夏卫视（备用）
+http://183.237.71.182:40000/hls/46/index.m3u8
+#EXTINF:-1 group-title="卫视备用",安徽卫视（备用）
+http://183.237.71.182:40000/hls/23/index.m3u8
+#EXTINF:-1 group-title="卫视备用",山东卫视（备用）
+http://183.237.71.182:40000/hls/26/index.m3u8
+#EXTINF:-1 group-title="卫视备用",山东教育（备用）
+http://183.237.71.182:40000/hls/55/index.m3u8
+#EXTINF:-1 group-title="卫视备用",山西卫视（备用）
+http://183.237.71.182:40000/hls/42/index.m3u8
+#EXTINF:-1 group-title="卫视备用",广东体育（备用）
+http://183.237.71.182:40000/hls/67/index.m3u8
+#EXTINF:-1 group-title="卫视备用",广东卫视（备用）
+http://183.237.71.182:40000/hls/63/index.m3u8
+#EXTINF:-1 group-title="卫视备用",广东少儿（备用）
+http://183.237.71.182:40000/hls/71/index.m3u8
+#EXTINF:-1 group-title="卫视备用",广东影视（备用）
+http://183.237.71.182:40000/hls/70/index.m3u8
+#EXTINF:-1 group-title="卫视备用",广东新闻（备用）
+http://183.237.71.182:40000/hls/65/index.m3u8
+#EXTINF:-1 group-title="卫视备用",广东民生（备用）
+http://183.237.71.182:40000/hls/66/index.m3u8
+#EXTINF:-1 group-title="卫视备用",广东珠江（备用）
+http://183.237.71.182:40000/hls/64/index.m3u8
+#EXTINF:-1 group-title="卫视备用",广西卫视（备用）
+http://183.237.71.182:40000/hls/39/index.m3u8
+#EXTINF:-1 group-title="卫视备用",新疆卫视（备用）
+http://183.237.71.182:40000/hls/48/index.m3u8
+#EXTINF:-1 group-title="卫视备用",江苏卫视（备用）
+http://183.237.71.182:40000/hls/21/index.m3u8
+#EXTINF:-1 group-title="卫视备用",江西卫视（备用）
+http://183.237.71.182:40000/hls/27/index.m3u8
+#EXTINF:-1 group-title="卫视备用",江西新闻频道（备用）
+http://107.150.60.122/live/jxtv7.m3u8
+#EXTINF:-1 group-title="卫视备用",河北卫视（备用）
+http://183.237.71.182:40000/hls/37/index.m3u8
+#EXTINF:-1 group-title="卫视备用",河南卫视（备用）
+http://183.237.71.182:40000/hls/34/index.m3u8
+#EXTINF:-1 group-title="卫视备用",浙江卫视（备用）
+http://183.237.71.182:40000/hls/20/index.m3u8
+#EXTINF:-1 group-title="卫视备用",海南卫视（备用）
+http://183.237.71.182:40000/hls/45/index.m3u8
+#EXTINF:-1 group-title="卫视备用",深圳卫视（备用）
+http://183.237.71.182:40000/hls/28/index.m3u8
+#EXTINF:-1 group-title="卫视备用",湖北卫视（备用）
+http://183.237.71.182:40000/hls/29/index.m3u8
+#EXTINF:-1 group-title="卫视备用",湖南卫视（备用）
+http://183.237.71.182:40000/hls/19/index.m3u8
+#EXTINF:-1 group-title="卫视备用",湖南娱乐（备用）
+http://107.150.60.122/live/hnyl.m3u8
+#EXTINF:-1 group-title="卫视备用",甘肃卫视（备用）
+http://183.237.71.182:40000/hls/49/index.m3u8
+#EXTINF:-1 group-title="卫视备用",经济科教（备用）
+http://183.237.71.182:40000/hls/68/index.m3u8
+#EXTINF:-1 group-title="卫视备用",西藏卫视（备用）
+http://183.237.71.182:40000/hls/47/index.m3u8
+#EXTINF:-1 group-title="卫视备用",贵州卫视（备用）
+http://183.237.71.182:40000/hls/32/index.m3u8
+#EXTINF:-1 group-title="卫视备用",辽宁卫视（备用）
+http://183.237.71.182:40000/hls/30/index.m3u8
+#EXTINF:-1 group-title="卫视备用",重庆卫视（备用）
+http://183.237.71.182:40000/hls/36/index.m3u8
+#EXTINF:-1 group-title="卫视备用",金鹰卡通（备用）
+http://183.237.71.182:40000/hls/52/index.m3u8
+#EXTINF:-1 group-title="卫视备用",陕西卫视（备用）
+http://183.237.71.182:40000/hls/41/index.m3u8
+#EXTINF:-1 group-title="卫视备用",青海卫视（备用）
+http://183.237.71.182:40000/hls/44/index.m3u8
+#EXTINF:-1 group-title="卫视备用",黑龙江卫视（备用）
+http://183.237.71.182:40000/hls/31/index.m3u8
+#EXTINF:-1 group-title="地方台备用",上虞文化影院（备用）
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",上虞新商都（备用）
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",上虞新闻综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",中国蓝新闻（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",余姚姚江文化（备用）
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",余姚新闻综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",兰溪新闻综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",嵊州新闻综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",平湖新闻综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",平湖民生休闲（备用）
+http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",广州南国都市（备用）
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1 group-title="地方台备用",广州新闻频道（备用）
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=520177bc9dd6916a7d6fa86bdb3f8830&txTime=191b5f5b230
+#EXTINF:-1 group-title="地方台备用",广州综合频道（备用）
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86
+#EXTINF:-1 group-title="地方台备用",杭州余杭平安（备用）
+http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
+#EXTINF:-1 group-title="地方台备用",杭州余杭未来（备用）
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+#EXTINF:-1 group-title="地方台备用",杭州余杭综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
+#EXTINF:-1 group-title="地方台备用",武义新闻综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",浙江之江纪录（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江公共新闻（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江国际（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江好易购（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel011/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江少儿（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江影视娱乐（备用）
+https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江教科影院（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江民生休闲（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江经济生活（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",浙江钱江都市（备用）
+http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+#EXTINF:-1 group-title="地方台备用",萧山新闻综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",萧山生活频道（备用）
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
+#EXTINF:-1 group-title="地方台备用",诸暨新闻综合（备用）
+http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
+#EXTINF:-1 group-title="海外备用",CGTN（备用）
+https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
+#EXTINF:-1 group-title="海外备用",CGTN俄语（备用）
+https://0472.org/hls/cgtne.m3u8
+#EXTINF:-1 group-title="海外备用",CGTN法语（备用）
+https://0472.org/hls/cgtnf.m3u8
+#EXTINF:-1 group-title="海外备用",CGTN纪录（备用）
+https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:-1 group-title="海外备用",CGTN西语（备用）
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 group-title="海外备用",CGTN阿语（备用）
+https://0472.org/hls/cgtna.m3u8
+#EXTINF:-1 group-title="重庆备用",万州三峡（备用）
+https://wanzhoulive.cbg.cn/c2F0hmi/1000/live.m3u8
+#EXTINF:-1 group-title="重庆备用",江津综合（备用）
+http://222.179.155.21:1935/ch1.m3u8
+#EXTINF:-1 group-title="重庆备用",涪陵综合（备用）
+http://183.64.215.48:1002/1.m3u8
+#EXTINF:-1 group-title="重庆备用",荣昌综合（备用）
+http://183.64.181.25:40023/rongchang01.m3u8
+#EXTINF:-1 group-title="重庆备用",铜梁综合（备用）
+http://183.64.174.171:40123/ch1.m3u8
+#EXTINF:-1 group-title="央视备用",CCTV12（备用）
+http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="央视备用",CCTV13（备用）
+http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="央视备用",CCTV14（备用）
+http://107.150.60.122/live/cctv14hd.m3u8
+#EXTINF:-1 group-title="央视备用",CCTV5+（备用）
+http://183.237.71.182:40000/hls/16/index.m3u8
+#EXTINF:-1 group-title="央视备用",CCTV9（备用）
+http://107.150.60.122/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="央视备用",CETV1综合教育（备用）
+http://183.237.71.182:40000/hls/54/index.m3u8
+#EXTINF:-1 group-title="央视备用",CETV2空中课堂（备用）
+http://183.237.71.182:40000/hls/61/index.m3u8
+#EXTINF:-1 group-title="央视备用",CETV4职业教育（备用）
+http://183.237.71.182:40000/hls/62/index.m3u8
+#EXTINF:-1 group-title="央视备用",CHC动作电影（备用）
+http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
+#EXTINF:-1 group-title="央视备用",CHC家庭影院（备用）
+http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
+#EXTINF:-1 group-title="央视备用",CHC影迷电影（备用）
+http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
+#EXTINF:-1 group-title="UHD备用",东方4K（备用）
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 group-title="UHD备用",江苏4K（备用）
+http://8.138.7.223/tv/jsws4k.php
