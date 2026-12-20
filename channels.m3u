@@ -304,7 +304,7 @@ https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/proxy/gxtv-xw.m3u8
 #EXTINF:-1 tvg-name="玉林新闻综合" group-title="新闻",玉林新闻综合
 https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/relay/gdy-3289-4042.m3u8
 #EXTINF:-1 tvg-name="海峡卫视" group-title="卫视",海峡卫视
-https://cdn.qd.je/163189/hxws2
+https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/relay/fjtv-province-665248523855695872.m3u8
 #EXTINF:-1 tvg-name="泉州新闻综合" group-title="新闻",泉州新闻综合
 https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/proxy/quanzhou-news-tv.m3u8
 #EXTINF:-1 tvg-name="石狮新闻综合" group-title="新闻",石狮新闻综合
@@ -4514,11 +4514,11 @@ https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 #EXTINF:-1 group-title="港澳台备用",靖洋戏剧
 https://hrtv.118138.xyz/hr/6Z2W5rSL5oiP5Ymn.m3u8
 #EXTINF:-1 group-title="港澳台备用",龙华电影
-https://cdn.qd.je/163189/lhdy
+https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
 #EXTINF:-1 group-title="港澳台备用",龙华经典
-https://cdn.qd.je/163189/lhjd
+https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
 #EXTINF:-1 group-title="港澳台备用",HOY 78
-https://cdn.qd.je/163189/hoy78
+https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 #EXTINF:-1 group-title="港澳台备用",RTHK 32
 https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8
 #EXTINF:-1 group-title="港澳台备用",TVB 功夫粤
@@ -4638,7 +4638,7 @@ https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
 #EXTINF:-1 group-title="港澳台备用",龙华 iE
 https://hrtv.118138.xyz/hr/6b6Z5Y2OIGlF.m3u8
 #EXTINF:-1 group-title="港澳台备用",龙华卡通
-https://cdn.qd.je/163189/lhkt
+https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
 #EXTINF:-1 group-title="港澳台备用",龙祥时代
 https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 #EXTINF:-1 group-title="港澳台备用",HOY 77
@@ -4687,12 +4687,6 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 group-title="港澳台备用",Now TVRock
 https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="港澳台备用",NOW新闻台
-https://cdn.qd.je/163189/now
-#EXTINF:-1 group-title="港澳台备用",龙华戏剧
-https://cdn.qd.je/163189/lhxj
-#EXTINF:-1 group-title="港澳台备用",龙华洋片
-https://cdn.qd.je/163189/lhyp
 #EXTINF:-1 tvg-name="CCTV5+体育赛事" group-title="央视",CCTV5+体育赛事
 http://internet-wlan.cn:10001/udp/233.18.204.67:5140
 #EXTINF:-1 tvg-name="CCTV6电影" group-title="央视",CCTV6电影
