@@ -4737,6 +4737,26 @@ https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
 https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
 #EXTINF:-1 tvg-name="靖天综合" group-title="港澳台",靖天综合
 https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
+#EXTINF:-1 tvg-name="翡翠台4K(字幕)" group-title="港澳台",翡翠台4K(字幕)
+http://cdn3.indevs.in/stream/tvb/fct4k/
+#EXTINF:-1 tvg-name="华丽翡翠台2" group-title="港澳台",华丽翡翠台2
+http://cdn3.indevs.in/stream/live/hlt/
+#EXTINF:-1 tvg-name="TVB星河2" group-title="港澳台",TVB星河2
+http://cdn3.indevs.in/stream/live/tvbxh/
+#EXTINF:-1 tvg-name="未来频道" group-title="港澳台",未来频道
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+#EXTINF:-1 tvg-name="CNA" group-title="港澳台",CNA
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+#EXTINF:-1 tvg-name="韩国新闻" group-title="港澳台",韩国新闻
+http://amdlive.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+#EXTINF:-1 tvg-name="唯心电视" group-title="港澳台",唯心电视
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-name="唯心电视2" group-title="港澳台",唯心电视2
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 tvg-name="唯心电视3" group-title="港澳台",唯心电视3
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-name="唯心电视4" group-title="港澳台",唯心电视4
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
 http://103.38.82.178:5006/relay/ysp-cctv6.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
