@@ -4511,7 +4511,7 @@ http://103.38.82.178:5006/proxy/cp-ef839007634c3233.m3u8
 http://103.38.82.178:5006/fengshows-info.flv?live=1
 #EXTINF:-1 group-title="港澳台",凤凰中文
 http://103.38.82.178:5006/fengshows-chinese.flv?live=1
-#EXTINF:-1 group-title="港澳台",凤凰香港
+#EXTINF:-1 group-title="港澳台",凤凰香港（备用）
 http://103.38.82.178:5006/fengshows-hongkong.flv?live=1
 #EXTINF:-1 group-title="港澳台",TVB新闻
 http://103.38.82.178:5006/proxy/cp-1657a9a5e56d33d2.m3u8
@@ -4733,6 +4733,20 @@ http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-name="唯心电视4" group-title="港澳台",唯心电视4
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 tvg-name="凤凰香港" group-title="港澳台",凤凰香港
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+#EXTINF:-1 tvg-name="唯心电视" group-title="港澳台",唯心电视
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯（高清）" group-title="港澳台",凤凰资讯（高清）
+http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="HOY资讯" group-title="港澳台",HOY资讯
+https://fast.hidns.vip/163189/hoy78
+#EXTINF:-1 tvg-name="RTHK31（1080）" group-title="港澳台",RTHK31（1080）
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-name="RTHK32（1080）" group-title="港澳台",RTHK32（1080）
+https://fast.hidns.vip/163189/rthk32
+#EXTINF:-1 tvg-name="TVB华丽翡翠" group-title="港澳台",TVB华丽翡翠
+https://cdn3.indevs.in/stream/live/hlt/
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
 http://103.38.82.178:5006/relay/ysp-cctv6.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
