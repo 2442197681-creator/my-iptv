@@ -4669,7 +4669,7 @@ https://hrtv.118138.xyz/hr/5bm05LujTVVDSA.m3u8
 https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="明珠台（备用）" group-title="港澳台",明珠台（备用）
 https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
-#EXTINF:-1 tvg-name="民视新闻" group-title="港澳台",民视新闻
+#EXTINF:-1 tvg-name="民视新闻" group-title="港澳台",民视新闻（备用）
 https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="民视旅游" group-title="港澳台",民视旅游
 https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
@@ -4747,6 +4747,24 @@ https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 https://fast.hidns.vip/163189/rthk32
 #EXTINF:-1 tvg-name="TVB华丽翡翠" group-title="港澳台",TVB华丽翡翠
 https://cdn3.indevs.in/stream/live/hlt/
+#EXTINF:-1 tvg-name="HBo高清" group-title="港澳台",HBo高清
+http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="天映频道国" group-title="港澳台",天映频道国
+http://50.7.38.210:8072/Celestial/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="Astro iQiyi" group-title="港澳台",Astro iQiyi
+http://50.7.38.210:8072/Qiyi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="TVBS Asia" group-title="港澳台",TVBS Asia
+http://50.7.38.210:8072/Tvbasia/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="无线新闻" group-title="港澳台",无线新闻
+http://50.7.38.210:8072/inews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="TVB星河3" group-title="港澳台",TVB星河3
+http://50.7.38.210:8072/Xinhe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="信吉" group-title="港澳台",信吉
+http://50.7.38.210:8072/huanyutaiwan_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="Astro 欢喜" group-title="港澳台",Astro 欢喜
+http://50.7.38.210:8072/Huahee/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="民视新闻" group-title="港澳台",民视新闻
+http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
 http://103.38.82.178:5006/relay/ysp-cctv6.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
