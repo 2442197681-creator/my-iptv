@@ -2799,21 +2799,21 @@ http://112.92.129.96:9898/hls/110/index.m3u8
 http://112.92.129.96:9898/hls/122/index.m3u8
 #EXTINF:-1 tvg-name="澳视澳门" group-title="港澳台",澳视澳门
 http://112.92.129.96:9898/hls/135/index.m3u8
-#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1（备用）
 http://112.92.129.96:9898/hls/18/index.m3u8
-#EXTINF:-1 tvg-name="CCTV2" group-title="央视",CCTV2
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视",CCTV2（备用）
 http://112.92.129.96:9898/hls/19/index.m3u8
-#EXTINF:-1 tvg-name="CCTV3" group-title="央视",CCTV3
+#EXTINF:-1 tvg-name="CCTV3" group-title="央视",CCTV3（备用）
 http://112.92.129.96:9898/hls/20/index.m3u8
-#EXTINF:-1 tvg-name="CCTV4" group-title="央视",CCTV4
+#EXTINF:-1 tvg-name="CCTV4" group-title="央视",CCTV4（备用）
 http://112.92.129.96:9898/hls/21/index.m3u8
-#EXTINF:-1 tvg-name="CCTV5" group-title="央视",CCTV5
+#EXTINF:-1 tvg-name="CCTV5" group-title="央视",CCTV5（备用）
 http://112.92.129.96:9898/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="央视",CCTV5+
 http://112.92.129.96:9898/hls/23/index.m3u8
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6（备用）
 http://112.92.129.96:9898/hls/24/index.m3u8
-#EXTINF:-1 tvg-name="CCTV7" group-title="央视",CCTV7
+#EXTINF:-1 tvg-name="CCTV7" group-title="央视",CCTV7（备用）
 http://112.92.129.96:9898/hls/25/index.m3u8
 #EXTINF:-1 tvg-name="CCTV8" group-title="央视",CCTV8
 http://112.92.129.96:9898/hls/26/index.m3u8
@@ -2823,7 +2823,7 @@ http://112.92.129.96:9898/hls/27/index.m3u8
 http://112.92.129.96:9898/hls/28/index.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="央视",CCTV11
 http://112.92.129.96:9898/hls/29/index.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="央视",CCTV12
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视",CCTV12（备用）
 http://112.92.129.96:9898/hls/30/index.m3u8
 #EXTINF:-1 tvg-name="CCTV13" group-title="央视",CCTV13
 http://112.92.129.96:9898/hls/31/index.m3u8
@@ -4957,3 +4957,17 @@ http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
 http://103.38.82.178:5006/relay/ysp-cctv6.m3u8
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
+http://103.38.82.178:5006/ysp-cast/cast/ysp-cctv1.m3u8
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视",CCTV2
+http://103.38.82.178:5006/ysp-cast/cast/ysp-cctv2.m3u8
+#EXTINF:-1 tvg-name="CCTV3" group-title="央视",CCTV3
+http://103.38.82.178:5006/ysp-cast/cast/ysp-cctv3.m3u8
+#EXTINF:-1 tvg-name="CCTV4" group-title="央视",CCTV4
+http://103.38.82.178:5006/ysp-cast/cast/ysp-cctv4.m3u8
+#EXTINF:-1 tvg-name="CCTV5" group-title="央视",CCTV5
+http://103.38.82.178:5006/ysp-cast/cast/ysp-cctv5.m3u8
+#EXTINF:-1 tvg-name="CCTV7" group-title="央视",CCTV7
+http://103.38.82.178:5006/ysp-cast/cast/ysp-cctv7.m3u8
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视",CCTV12
+http://103.38.82.178:5006/ysp-cast/cast/ysp-cctv12.m3u8
