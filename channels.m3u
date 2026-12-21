@@ -2811,7 +2811,7 @@ http://112.92.129.96:9898/hls/21/index.m3u8
 http://112.92.129.96:9898/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="央视",CCTV5+
 http://112.92.129.96:9898/hls/23/index.m3u8
-#EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
+#EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6（备用）
 http://112.92.129.96:9898/hls/24/index.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="央视",CCTV7
 http://112.92.129.96:9898/hls/25/index.m3u8
@@ -4955,3 +4955,5 @@ http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=1
 #EXTINF:-1 group-title="港澳台",TVB_Plus
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2
+#EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
+http://103.38.82.178:5006/relay/ysp-cctv6.m3u8
