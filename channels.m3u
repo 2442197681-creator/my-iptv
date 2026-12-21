@@ -1811,8 +1811,6 @@ https://lunbo.ottiptv.cc/huya/11602036
 https://lunbo.ottiptv.cc/huya/11352934
 #EXTINF:-1 tvg-name="鼻屎多少卡" group-title="虎牙",鼻屎多少卡
 https://lunbo.ottiptv.cc/huya/30080195
-#EXTINF:-1 tvg-name="4K花园" group-title="4K",4K花园
-https://lunbo.ottiptv.cc/huya/22188414
 #EXTINF:-1 tvg-name="渔洞墨" group-title="虎牙",渔洞墨
 https://lunbo.ottiptv.cc/huya/26355767
 #EXTINF:-1 tvg-name="君临剧美丽" group-title="虎牙",君临剧美丽
@@ -2517,6 +2515,8 @@ https://lunbo.ottiptv.cc/huya/23864480
 https://lunbo.ottiptv.cc/huya/23865164
 #EXTINF:-1 tvg-name="木火之灵" group-title="虎牙",木火之灵
 https://lunbo.ottiptv.cc/huya/31117438
+#EXTINF:-1 tvg-name="4K花园" group-title="虎牙",4K花园
+https://lunbo.ottiptv.cc/huya/22188414
 #EXTINF:-1 tvg-name="TVB翡翠台" group-title="港澳台",TVB翡翠台
 http://112.92.129.96:9898/hls/91/index.m3u8
 #EXTINF:-1 tvg-name="TVB明珠台" group-title="港澳台",TVB明珠台
