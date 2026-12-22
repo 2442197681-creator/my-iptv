@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVBPlus" tvg-name="TVB Plus" group-title="港澳台",TVB Plus
+http://103.38.82.178:5006/proxy/cp-1e5404e96acaca56.m3u8
