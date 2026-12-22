@@ -2627,6 +2627,8 @@ http://198.204.228.26/live/hnws4k.m3u8?ysp
 http://198.204.228.26/live/dfws4k.m3u8?ysp
 #EXTINF:-1 tvg-name="深圳卫视4K" group-title="4K",深圳卫视4K
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=szws4k
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="4K",广东卫视4K
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdws4k
 #EXTINF:-1 tvg-name="北京KAKU少儿" group-title="轮播",北京KAKU少儿
 http://112.92.129.96:9898/hls/70/index.m3u8
 #EXTINF:-1 tvg-name="北京纪实科教" group-title="轮播",北京纪实科教
