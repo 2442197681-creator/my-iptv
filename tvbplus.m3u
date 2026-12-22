@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TVBPlus" tvg-name="TVB Plus" group-title="港澳台",TVB Plus
 http://103.38.82.178:5006/proxy/cp-1e5404e96acaca56.m3u8
+#EXTINF:-1 tvg-id="TVBPlus2" tvg-name="TVB Plus 备用" group-title="港澳台",TVB Plus（备用）
+http://50.7.38.210:8072/j2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
