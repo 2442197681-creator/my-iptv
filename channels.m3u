@@ -4825,6 +4825,14 @@ http://50.7.38.210:8072/huanyutaiwan_twn/playlist.m3u8?tid=mc2ccf10825296&ct=117
 http://50.7.38.210:8072/Huahee/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="民视新闻" group-title="港澳台",民视新闻
 http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="J2（1080）" group-title="港澳台",J2（1080）
+http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/425405946?ticket=c2361e9c10115d8f8098c5aaff969493e5d84984&profile=pass
+#EXTINF:-1 tvg-name="无线新闻台（1080）" group-title="港澳台",无线新闻台（1080）
+http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/2124829131?ticket=82747bf296d0ca2230f97cab4c3fcbafec76b280&profile=pass
+#EXTINF:-1 tvg-name="明珠台（1080）" group-title="港澳台",明珠台（1080）
+http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/693885245?ticket=7731c4b7839ca74a577c0bbf5026b16fde22bdb6&profile=pass
+#EXTINF:-1 tvg-name="无线资讯台（1080）" group-title="港澳台",无线资讯台（1080）
+http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/1298184103?ticket=568818969489da1a3523aed96880ba5a74ac34f1&profile=pass
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
 http://103.38.82.178:5006/relay/ysp-cctv6.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
