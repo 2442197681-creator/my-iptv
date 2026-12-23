@@ -2621,6 +2621,40 @@ https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 https://event.pull.hebtv.com:443/live/live101.m3u8
 #EXTINF:-1 tvg-name="重庆卫视4K" group-title="4K",重庆卫视4K
 https://cqonsitecdn.cbgcloud.com/qf6jl2/as96k4.m3u8
+#EXTINF:-1 tvg-name="湖南卫视4K" group-title="4K",湖南卫视4K
+http://198.204.228.26/live/hnws4k.m3u8?ysp
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="4K",东方卫视4K
+http://198.204.228.26/live/dfws4k.m3u8?ysp
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="4K",深圳卫视4K
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=szws4k
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="4K",广东卫视4K
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdws4k
+#EXTINF:-1 tvg-name="CCTV16-4K" group-title="4K",CCTV16-4K
+http://139.215.98.88/PLTV/88888888/224/3221225902/10000100000000060000000016498622_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="江西卫视4K" group-title="4K",江西卫视4K
+http://139.215.98.88/PLTV/88888888/224/3221225510/10000100000000060000000000029577_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="辽宁卫视4K" group-title="4K",辽宁卫视4K
+http://139.215.98.88/PLTV/88888888/224/3221225547/10000100000000060000000000049632_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="4K",江苏卫视4K
+http://139.215.98.88/PLTV/88888888/224/3221225526/10000100000000060000000000029585_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="山东卫视4K" group-title="4K",山东卫视4K
+http://139.215.98.88/PLTV/88888888/224/3221225538/10000100000000060000000000029591_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="浙江卫视4K" group-title="4K",浙江卫视4K
+http://139.215.98.88/PLTV/88888888/224/3221225530/10000100000000060000000000029587_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="四川卫视4K" group-title="4K",四川卫视4K
+http://139.215.98.88/PLTV/88888888/224/3221225528/10000100000000060000000000029586_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="CCTV4K超高清（备用）" group-title="4K",CCTV4K超高清（备用）
+http://139.215.98.88/PLTV/88888888/224/3221225761/10000100000000060000000014254011_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="贵州卫视4K（备用）" group-title="4K",贵州卫视4K（备用）
+http://139.215.98.88/PLTV/88888888/224/3221225551/10000100000000060000000000049676_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="东方卫视4K（备用）" group-title="4K",东方卫视4K（备用）
+http://139.215.98.88/PLTV/88888888/224/3221225572/10000100000000060000000000029666_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="广东卫视4K（备用）" group-title="4K",广东卫视4K（备用）
+http://139.215.98.88/PLTV/88888888/224/3221225856/10000100000000060000000015317264_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="深圳卫视4K（备用）" group-title="4K",深圳卫视4K（备用）
+http://139.215.98.88/PLTV/88888888/224/3221225512/10000100000000060000000000029578_0.smil&socks5=124.235.143.30:12120
+#EXTINF:-1 tvg-name="湖南卫视4K（备用）" group-title="4K",湖南卫视4K（备用）
+http://139.215.98.88/PLTV/88888888/224/3221225500/10000100000000060000000000029511_0.smil&socks5=124.235.143.30:12120
 #EXTINF:-1 tvg-name="北京KAKU少儿" group-title="轮播",北京KAKU少儿
 http://112.92.129.96:9898/hls/70/index.m3u8
 #EXTINF:-1 tvg-name="北京纪实科教" group-title="轮播",北京纪实科教
@@ -4283,64 +4317,6 @@ https://cdn.qd.je/163189/lhkt
 https://cdn.qd.je/163189/hxws2
 #EXTINF:-1 group-title="港澳台备用",CCTV16备用
 https://cdn.qd.je/163189/cctv16
-#EXTINF:-1 tvg-name="CCTV5+体育赛事" group-title="央视",CCTV5+体育赛事
-http://internet-wlan.cn:10001/udp/233.18.204.67:5140
-#EXTINF:-1 tvg-name="CCTV6电影" group-title="央视",CCTV6电影
-http://internet-wlan.cn:10001/udp/233.18.204.72:5140
-#EXTINF:-1 tvg-name="CCTV7国防军事" group-title="央视",CCTV7国防军事
-http://internet-wlan.cn:10001/udp/233.18.204.73:5140
-#EXTINF:-1 tvg-name="CCTV8电视剧" group-title="央视",CCTV8电视剧
-http://internet-wlan.cn:10001/udp/233.18.204.74:5140
-#EXTINF:-1 tvg-name="CCTV9纪录" group-title="央视",CCTV9纪录
-http://internet-wlan.cn:10001/udp/233.18.204.75:5140
-#EXTINF:-1 tvg-name="CCTV11戏曲" group-title="央视",CCTV11戏曲
-http://internet-wlan.cn:10001/udp/233.18.204.77:5140
-#EXTINF:-1 tvg-name="CCTV12社会与法" group-title="央视",CCTV12社会与法
-http://internet-wlan.cn:10001/udp/233.18.204.78:5140
-#EXTINF:-1 tvg-name="CCTV13新闻" group-title="央视",CCTV13新闻
-http://internet-wlan.cn:10001/udp/233.18.204.79:5140
-#EXTINF:-1 tvg-name="CCTV14少儿" group-title="央视",CCTV14少儿
-http://internet-wlan.cn:10001/udp/233.18.204.80:5140
-#EXTINF:-1 tvg-name="CCTV15音乐" group-title="央视",CCTV15音乐
-http://internet-wlan.cn:10001/udp/233.18.204.81:5140
-#EXTINF:-1 tvg-name="CCTV17农业农村" group-title="央视",CCTV17农业农村
-http://internet-wlan.cn:10001/udp/233.18.204.83:5140
-#EXTINF:-1 tvg-name="CCTV台球" group-title="央视",CCTV台球
-http://internet-wlan.cn:10001/udp/233.18.204.177:5140
-#EXTINF:-1 tvg-name="CCTV兵器科技" group-title="央视",CCTV兵器科技
-http://internet-wlan.cn:10001/udp/233.18.204.178:5140
-#EXTINF:-1 tvg-name="CCTV世界地理" group-title="央视",CCTV世界地理
-http://internet-wlan.cn:10001/udp/233.18.204.179:5140
-#EXTINF:-1 tvg-name="CCTV女性时尚" group-title="央视",CCTV女性时尚
-http://internet-wlan.cn:10001/udp/233.18.204.180:5140
-#EXTINF:-1 tvg-name="CCTV高尔夫网球" group-title="央视",CCTV高尔夫网球
-http://internet-wlan.cn:10001/udp/233.18.204.181:5140
-#EXTINF:-1 tvg-name="CCTV文化精品" group-title="央视",CCTV文化精品
-http://internet-wlan.cn:10001/udp/233.18.204.186:5140
-#EXTINF:-1 tvg-name="上海都市" group-title="地方台",上海都市
-http://internet-wlan.cn:10001/udp/233.18.204.53:5140
-#EXTINF:-1 tvg-name="东方影视" group-title="地方台",东方影视
-http://internet-wlan.cn:10001/udp/233.18.204.55:5140
-#EXTINF:-1 tvg-name="第一财经" group-title="地方台",第一财经
-http://internet-wlan.cn:10001/udp/233.18.204.59:5140
-#EXTINF:-1 tvg-name="五星体育" group-title="地方台",五星体育
-http://internet-wlan.cn:10001/udp/233.18.204.58:5140
-#EXTINF:-1 tvg-name="哈哈炫动" group-title="地方台",哈哈炫动
-http://internet-wlan.cn:10001/udp/233.18.204.54:5140
-#EXTINF:-1 tvg-name="金色学堂" group-title="地方台",金色学堂
-http://internet-wlan.cn:10001/udp/233.18.204.66:5140
-#EXTINF:-1 tvg-name="新闻综合" group-title="地方台",新闻综合
-http://internet-wlan.cn:10001/udp/233.18.204.57:5140
-#EXTINF:-1 tvg-name="七彩戏剧" group-title="地方台",七彩戏剧
-http://internet-wlan.cn:10001/udp/233.18.204.50:5140
-#EXTINF:-1 tvg-name="东方购物" group-title="地方台",东方购物
-http://internet-wlan.cn:10001/udp/233.18.204.15:5140
-#EXTINF:-1 tvg-name="云电竞" group-title="地方台",云电竞
-http://internet-wlan.cn:10001/udp/233.18.204.13:5140
-#EXTINF:-1 tvg-name="海钓频道" group-title="地方台",海钓频道
-http://internet-wlan.cn:10001/udp/233.18.204.42:5140
-#EXTINF:-1 tvg-name="纪实人文" group-title="地方台",纪实人文
-http://internet-wlan.cn:10001/udp/233.18.204.47:5140
 #EXTINF:-1 group-title="港澳台备用",CNA（备用）
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 #EXTINF:-1 group-title="港澳台备用",HISTORY（备用）
@@ -4581,6 +4557,8 @@ http://103.38.82.178:5006/proxy/cp-f68f2ef7e9c1839a.m3u8
 http://103.38.82.178:5006/proxy/cp-9c3d19b7d6366060.m3u8
 #EXTINF:-1 group-title="港澳台",翡翠台(需选字幕)
 http://103.38.82.178:5006/proxy/cp-638e3827adf3c351.m3u8
+#EXTINF:-1 tvg-name="翡翠台（IPTV原码）" group-title="港澳台",翡翠台（IPTV原码）
+http://120.198.84.146:9901/tsfile/live/1020_1.m3u8
 #EXTINF:-1 group-title="港澳台",华丽翡翠台
 http://103.38.82.178:5006/proxy/cp-68c65dabab410f8a.m3u8
 #EXTINF:-1 group-title="港澳台",翡翠北美台
