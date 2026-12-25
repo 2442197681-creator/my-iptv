@@ -701,12 +701,6 @@ https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/proxy/xumo-99951379.m3u8
 https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/relay/gdy-2336-1364.m3u8
 #EXTINF:-1 tvg-name="新沂体育中心" group-title="体育",新沂体育中心
 https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/relay/gdy-3670-1812.m3u8
-#EXTINF:-1 tvg-name="CHC影迷电影" group-title="轮播",CHC影迷电影
-http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=952383261
-#EXTINF:-1 tvg-name="CHC动作电影" group-title="轮播",CHC动作电影
-http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=644368714
-#EXTINF:-1 tvg-name="CHC家庭影院" group-title="轮播",CHC家庭影院
-http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=644368373
 #EXTINF:-1 tvg-name="周星星" group-title="虎牙",周星星
 https://lunbo.ottiptv.cc/huya/11342412
 #EXTINF:-1 tvg-name="武林萌主唐小姐" group-title="虎牙",武林萌主唐小姐
@@ -983,8 +977,6 @@ http://70.39.201.210/gatt/?id=gat::fhzw
 http://70.39.201.210/gatt/?id=gat::fhzx
 #EXTINF:-1 tvg-name="凤凰香港" group-title="港澳台备用",凤凰香港（备用）
 http://70.39.201.210/gatt/?id=gat::fhhk
-#EXTINF:-1 tvg-name="TVB翡翠" group-title="港澳台",TVB翡翠
-http://70.39.201.210/gatt/?id=gat::tvb-fc
 #EXTINF:-1 tvg-name="TVB明珠" group-title="港澳台",TVB明珠
 http://70.39.201.210/gatt/?id=gat::tvb-pear
 #EXTINF:-1 tvg-name="TVB赛马" group-title="港澳台",TVB赛马
@@ -1007,8 +999,6 @@ http://70.39.201.210/gatt/?id=gat::ctv-news
 http://70.39.201.210/gatt/?id=gat::unique-news
 #EXTINF:-1 tvg-name="民视新闻" group-title="港澳台备用",民视新闻（备用）
 http://70.39.201.210/gatt/?id=gat::ftv-news
-#EXTINF:-1 tvg-name="台视新闻" group-title="港澳台备用",台视新闻（备用）
-http://70.39.201.210/gatt/?id=gat::ttv-news
 #EXTINF:-1 tvg-name="中视" group-title="港澳台备用",中视（备用）
 http://70.39.201.210/gatt/?id=gat::ctv
 #EXTINF:-1 tvg-name="华视" group-title="港澳台备用",华视（备用）
@@ -1039,10 +1029,6 @@ http://70.39.201.210/gatt/?id=gat::ftv-tw
 http://70.39.201.210/gatt/?id=gat::ftv-travel
 #EXTINF:-1 tvg-name="三立INEWS" group-title="港澳台备用",三立INEWS（备用）
 http://70.39.201.210/gatt/?id=gat::settv-inews
-#EXTINF:-1 tvg-name="八大第1" group-title="港澳台",八大第1
-http://70.39.201.210/gatt/?id=gat::gtv-first
-#EXTINF:-1 tvg-name="八大精彩" group-title="港澳台",八大精彩
-http://70.39.201.210/gatt/?id=gat::gtv-jc
 #EXTINF:-1 tvg-name="纬来体育" group-title="港澳台",纬来体育
 http://70.39.201.210/gatt/?id=gat::videoland-sport
 #EXTINF:-1 tvg-name="纬来娱乐" group-title="港澳台",纬来娱乐
@@ -1095,10 +1081,6 @@ http://70.39.201.210/gatt/?id=gat::tvb-hdn
 http://70.39.201.210/gatt/?id=gat::tvb-jc
 #EXTINF:-1 tvg-name="TVB识食" group-title="港澳台备用",TVB识食（备用）
 http://70.39.201.210/gatt/?id=gat::tvb-ss
-#EXTINF:-1 tvg-name="NOW爆谷" group-title="港澳台",NOW爆谷
-http://70.39.201.210/gatt/?id=gat::now-baogu-y
-#EXTINF:-1 tvg-name="NOW星影" group-title="港澳台",NOW星影
-http://70.39.201.210/gatt/?id=gat::now-superstars-y
 #EXTINF:-1 tvg-name="天映经典" group-title="港澳台备用",天映经典（备用）
 http://70.39.201.210/gatt/?id=gat::cccm
 #EXTINF:-1 tvg-name="中国电影" group-title="港澳台备用",中国电影（备用）
@@ -4349,12 +4331,6 @@ http://stream1.mytaizhou.net/xwzhnew/playlist.m3u8
 http://stream1.mytaizhou.net/jjshnew/playlist.m3u8
 #EXTINF:-1 group-title="地方台",泰州-3
 http://stream1.mytaizhou.net/ysylnew/playlist.m3u8
-#EXTINF:-1 group-title="地方台",盐城新闻综合
-https://live1yc.0515yc.cn/ycyt01/sd/live.m3u8
-#EXTINF:-1 group-title="地方台",盐城城市公共
-https://live1yc.0515yc.cn/ycet02/sd/live.m3u8
-#EXTINF:-1 group-title="地方台",盐城法制生活
-https://live1yc.0515yc.cn/ycst03/sd/live.m3u8
 #EXTINF:-1 group-title="港澳台备用",HOY 77
 https://fast.hidns.vip/163189/hoy
 #EXTINF:-1 group-title="港澳台备用",Pet Club TV
@@ -4391,38 +4367,6 @@ http://138.121.15.230:9002/LIFETIME/index.m3u8
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
 #EXTINF:-1 group-title="港澳台备用",Now TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 group-title="港澳台备用",HOY TV
-https://cdn.qd.je/163189/hoy
-#EXTINF:-1 group-title="港澳台备用",HOY资讯台
-https://cdn.qd.je/163189/hoy78
-#EXTINF:-1 group-title="港澳台备用",NOW新闻台
-https://cdn.qd.je/163189/now
-#EXTINF:-1 group-title="港澳台备用",RTHK 31备用
-https://cdn.qd.je/163189/rthk31
-#EXTINF:-1 group-title="港澳台备用",RTHK 32备用
-https://cdn.qd.je/163189/rthk32
-#EXTINF:-1 group-title="港澳台备用",广东珠江备用
-https://cdn.qd.je/163189/gdzj
-#EXTINF:-1 group-title="港澳台备用",五星体育备用
-https://cdn.qd.je/163189/wxty
-#EXTINF:-1 group-title="港澳台备用",龙华电影备用
-https://cdn.qd.je/163189/lhdy
-#EXTINF:-1 group-title="港澳台备用",龙华经典备用
-https://cdn.qd.je/163189/lhjd
-#EXTINF:-1 group-title="港澳台备用",龙华偶像备用
-https://cdn.qd.je/163189/lhox
-#EXTINF:-1 group-title="港澳台备用",龙华日韩备用
-https://cdn.qd.je/163189/lhrh
-#EXTINF:-1 group-title="港澳台备用",龙华戏剧
-https://cdn.qd.je/163189/lhxj
-#EXTINF:-1 group-title="港澳台备用",龙华洋片
-https://cdn.qd.je/163189/lhyp
-#EXTINF:-1 group-title="港澳台备用",龙华卡通备用
-https://cdn.qd.je/163189/lhkt
-#EXTINF:-1 group-title="港澳台备用",海峡卫视备用
-https://cdn.qd.je/163189/hxws2
-#EXTINF:-1 group-title="港澳台备用",CCTV16备用
-https://cdn.qd.je/163189/cctv16
 #EXTINF:-1 tvg-name="CCTV5+体育赛事" group-title="央视",CCTV5+体育赛事
 http://internet-wlan.cn:10001/udp/233.18.204.67:5140
 #EXTINF:-1 tvg-name="CCTV6电影" group-title="央视",CCTV6电影
