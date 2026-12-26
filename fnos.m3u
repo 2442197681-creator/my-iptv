@@ -2619,46 +2619,20 @@ http://112.92.129.96:9898/hls/135/index.m3u8
 http://112.92.129.96:9898/hls/106/index.m3u8
 #EXTINF:-1 group-title="港澳台",港澳台｜翡翠台(推荐)
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
-#EXTINF:-1 group-title="港澳台",港澳台｜翡翠台
-http://103.38.82.178:5006/proxy/cp-f68f2ef7e9c1839a.m3u8
 #EXTINF:-1 group-title="港澳台",港澳台｜翡翠台(4K)
 http://103.38.82.178:5006/proxy/cp-9c3d19b7d6366060.m3u8
 #EXTINF:-1 group-title="港澳台",港澳台｜翡翠台(需选字幕)
 http://103.38.82.178:5006/proxy/cp-638e3827adf3c351.m3u8
 #EXTINF:-1 tvg-name="翡翠台（IPTV原码）" group-title="港澳台",港澳台｜翡翠台（IPTV原码）
 http://120.198.84.146:9901/tsfile/live/1020_1.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜华丽翡翠台
-http://103.38.82.178:5006/proxy/cp-68c65dabab410f8a.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜翡翠北美台
-http://103.38.82.178:5006/proxy/cp-ef839007634c3233.m3u8
 #EXTINF:-1 group-title="港澳台",港澳台｜凤凰资讯
 http://103.38.82.178:5006/fengshows-info.flv?live=1
 #EXTINF:-1 group-title="港澳台",港澳台｜凤凰中文
 http://103.38.82.178:5006/fengshows-chinese.flv?live=1
 #EXTINF:-1 group-title="港澳台",港澳台｜凤凰香港（备用）
 http://103.38.82.178:5006/fengshows-hongkong.flv?live=1
-#EXTINF:-1 group-title="港澳台",港澳台｜TVB新闻
-http://103.38.82.178:5006/proxy/cp-1657a9a5e56d33d2.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜明珠台
-http://103.38.82.178:5006/proxy/cp-91853067ecafcf83.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜TVB娱乐新闻台
-http://103.38.82.178:5006/proxy/cp-0deb8e5eb034b4da.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜TVB1
-http://103.38.82.178:5006/proxy/cp-03c67dd49a7a5a1e.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜无线新闻台
-http://103.38.82.178:5006/proxy/cp-184f50084dc96cca.m3u8
 #EXTINF:-1 group-title="港澳台",港澳台｜TVBPlus
 http://103.38.82.178:5006/proxy/cp-1e5404e96acaca56.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜HOY TV
-http://103.38.82.178:5006/proxy/cp-3a48871c52562df3.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜HOY资讯台
-http://103.38.82.178:5006/proxy/cp-3b70bde81093a4a6.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜NOW新闻台
-http://103.38.82.178:5006/proxy/cp-26064b1c2c671487.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜RTHK31
-http://103.38.82.178:5006/proxy/cp-0d555fe81c761e37.m3u8
-#EXTINF:-1 group-title="港澳台",港澳台｜RTHK32
-http://103.38.82.178:5006/proxy/cp-4dae6531b8cf2175.m3u8
 #EXTINF:-1 tvg-name="CGTN Documentary" group-title="港澳台",港澳台｜CGTN Documentary
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 tvg-name="环球电视" group-title="港澳台",港澳台｜环球电视
