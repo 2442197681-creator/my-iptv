@@ -1153,6 +1153,10 @@ http://38.64.72.148:80/hls/modn/list/4009/playlist.m3u8
 http://38.64.72.148:80/hls/modn/list/4013/playlist.m3u8
 #EXTINF:-1 tvg-name="台视新闻台" group-title="港澳台（需要代理）",台视新闻台
 https://live.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-name="翡翠台（4K）" group-title="港澳台",翡翠台（4K）
+http://103.38.82.178:5006/proxy/cp-9c3d19b7d6366060.m3u8
+#EXTINF:-1 tvg-name="明珠台" group-title="港澳台",明珠台
+http://112.92.129.96:9898/hls/110/index.m3u8
 #EXTINF:-1 tvg-name="龙华经典" group-title="港澳台",龙华经典
 https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
 #EXTINF:-1 tvg-name="寰宇新闻台湾" group-title="港澳台",寰宇新闻台湾
@@ -1193,8 +1197,6 @@ https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 #EXTINF:-1 tvg-name="靖天国际" group-title="港澳台",靖天国际
 https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
-#EXTINF:-1 tvg-name="TVB明珠台" group-title="港澳台",TVB明珠台
-http://112.92.129.96:9898/hls/110/index.m3u8
 #EXTINF:-1 tvg-name="TVB翡翠台" group-title="港澳台",TVB翡翠台
 http://112.92.129.96:9898/hls/91/index.m3u8
 #EXTINF:-1 tvg-name="爱尔达日华" group-title="港澳台",爱尔达日华
@@ -1271,8 +1273,6 @@ https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
 http://112.92.129.96:9898/hls/135/index.m3u8
 #EXTINF:-1 tvg-name="环球电视" group-title="港澳台",环球电视
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
-#EXTINF:-1 group-title="港澳台",翡翠台(4K)
-http://103.38.82.178:5006/proxy/cp-9c3d19b7d6366060.m3u8
 #EXTINF:-1 tvg-name="TVB识食" group-title="港澳台",TVB识食
 https://hrtv.118138.xyz/hr/VFZC6K-G6aOf.m3u8
 #EXTINF:-1 tvg-name="梅州客家生活" group-title="港澳台",梅州客家生活
