@@ -4791,6 +4791,34 @@ http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/2124829131?ticket=82747bf
 http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/693885245?ticket=7731c4b7839ca74a577c0bbf5026b16fde22bdb6&profile=pass
 #EXTINF:-1 tvg-name="无线资讯台（1080）" group-title="港澳台",无线资讯台（1080）
 http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/1298184103?ticket=568818969489da1a3523aed96880ba5a74ac34f1&profile=pass
+#EXTINF:-1 tvg-name="NOW新闻台（需要代理）" group-title="港澳台",NOW新闻台（需要代理）
+https://fast.hidns.vip/163189/now
+#EXTINF:-1 tvg-name="RTHK31（需要代理）" group-title="港澳台",RTHK31（需要代理）
+https://fast.hidns.vip/163189/rthk31
+#EXTINF:-1 tvg-name="龙华电影（需要代理）" group-title="港澳台",龙华电影（需要代理）
+https://8.fast.hidns.vip/163189/lhdy
+#EXTINF:-1 tvg-name="龙华经典（需要代理）" group-title="港澳台",龙华经典（需要代理）
+https://8.fast.hidns.vip/163189/lhjd
+#EXTINF:-1 tvg-name="龙华戏剧（需要代理）" group-title="港澳台",龙华戏剧（需要代理）
+https://8.fast.hidns.vip/163189/lhxj
+#EXTINF:-1 tvg-name="龙华洋片（需要代理）" group-title="港澳台",龙华洋片（需要代理）
+https://8.fast.hidns.vip/163189/lhyp
+#EXTINF:-1 tvg-name="龙华卡通（需要代理）" group-title="港澳台",龙华卡通（需要代理）
+https://8.fast.hidns.vip/163189/lhkt
+#EXTINF:-1 tvg-name="民视闽南频道（需要代理）" group-title="港澳台",民视闽南频道（需要代理）
+http://37.27.111.214:8080/live/6/hls.m3u8
+#EXTINF:-1 tvg-name="中视闽南频道（需要代理）" group-title="港澳台",中视闽南频道（需要代理）
+http://37.27.111.214:8080/live/7/hls.m3u8
+#EXTINF:-1 tvg-name="台视新闻（需要代理）" group-title="港澳台",台视新闻（需要代理）
+http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="东森美洲2（需要代理）" group-title="港澳台",东森美洲2（需要代理）
+http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8
+#EXTINF:-1 tvg-name="FOCUS（需要代理）" group-title="港澳台",FOCUS（需要代理）
+http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-name="中旺电视（需要代理）" group-title="港澳台",中旺电视（需要代理）
+http://38.64.72.148:80/hls/modn/list/4010/playlist.m3u8
+#EXTINF:-1 tvg-name="民视新闻（需要代理）" group-title="港澳台",民视新闻（需要代理）
+http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
 http://103.38.82.178:5006/relay/ysp-cctv6.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
