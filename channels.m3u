@@ -1501,6 +1501,24 @@ https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
 https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="壹电视" group-title="港澳台",壹电视
 https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
+#EXTINF:-1 tvg-name="TVB1" group-title="港澳台",TVB1
+https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
+#EXTINF:-1 tvg-name="TVB新闻台" group-title="港澳台",TVB新闻台
+https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+#EXTINF:-1 tvg-name="凤凰中文（hrtv）" group-title="港澳台",凤凰中文（hrtv）
+https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+#EXTINF:-1 tvg-name="KMTV" group-title="港澳台",KMTV
+https://hrtv.118138.xyz/hr/S01UVg.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻（freetv）" group-title="港澳台",TVBS新闻（freetv）
+http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d
+#EXTINF:-1 tvg-name="八大戏剧（freetv）" group-title="港澳台",八大戏剧（freetv）
+http://50.7.38.210:8072/badadrama/playlist.m3u8
+#EXTINF:-1 tvg-name="凤凰中文（freetv）" group-title="港澳台",凤凰中文（freetv）
+http://120.198.84.146:9901/tsfile/live/1053_1.m3u8
+#EXTINF:-1 tvg-name="台视HD" group-title="港澳台",台视HD
+http://91.226.96.110:5555/TTV/index.m3u8
+#EXTINF:-1 tvg-name="年代新闻（freetv）" group-title="港澳台",年代新闻（freetv）
+http://50.7.38.210:8072/niandainews_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="虎牙八点档" group-title="虎牙",虎牙八点档
 https://lunbo.ottiptv.cc/huya/880261
 #EXTINF:-1 tvg-name="小迷糊" group-title="虎牙",小迷糊
