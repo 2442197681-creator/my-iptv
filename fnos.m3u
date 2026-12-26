@@ -2579,6 +2579,10 @@ https://vd4.bdstatic.com/mda-skqaewvqyx7p82ca/1080p/cae_h264/1795594116159002900
 https://txmov2.a.kwimgs.com/ksc1/O0Yr1C0Tjds1FooAWfMynlMFDioXZqoXnmef6U9kQfALDBnHseMu4wFtkgwTq3j8syZfJf9mo3NcbvtFZNXPtUjSG5Hl74nJtCvx6r5-50HwHkkXlK9k8rW95WUcZdHfpYe4qg3u6Ojb-hJQtlbe32B2TH1Ku8ONFG0F9L9p25wOeWueoI5EAyHTGOwhSE-T.mp4
 #EXTINF:-1 tvg-name="蛇形杀手" group-title="电影",电影｜蛇形杀手
 https://vd3.bdstatic.com/mda-skr82v0u1zmbzdfc/360p/bd265_cae_roi_v8591/1795680732534586682/mda-skr82v0u1zmbzdfc.mp4
+#EXTINF:-1 tvg-name="TVB娱乐新闻" group-title="港澳台（需要代理）",港澳台（需要代理）｜TVB娱乐新闻
+http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
+#EXTINF:-1 tvg-name="无线新闻台" group-title="港澳台（需要代理）",港澳台（需要代理）｜无线新闻台
+http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 #EXTINF:-1 tvg-name="NOW新闻台" group-title="港澳台（需要代理）",港澳台（需要代理）｜NOW新闻台
 https://fast.hidns.vip/163189/now
 #EXTINF:-1 tvg-name="RTHK31" group-title="港澳台（需要代理）",港澳台（需要代理）｜RTHK31
@@ -2759,10 +2763,6 @@ http://38.64.72.148:80/hls/modn/list/4013/playlist.m3u8
 https://live.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-name="TVB星河" group-title="港澳台",港澳台｜TVB星河
 https://cdn3.indevs.in/stream/live/tvbxh/
-#EXTINF:-1 tvg-name="TVB娱乐新闻" group-title="港澳台",港澳台｜TVB娱乐新闻
-http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
-#EXTINF:-1 tvg-name="无线新闻台" group-title="港澳台",港澳台｜无线新闻台
-http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 #EXTINF:-1 tvg-name="TVB练习生" group-title="港澳台",港澳台｜TVB练习生
 https://lunbo.ottiptv.cc/huya/23865132
 #EXTINF:-1 tvg-name="非凡武林" group-title="港澳台",港澳台｜非凡武林

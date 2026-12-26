@@ -971,6 +971,10 @@ https://lunbo.ottiptv.cc/huya/30764822
 https://lunbo.ottiptv.cc/huya/19863777
 #EXTINF:-1 tvg-name="天雷鼓鼓说剧" group-title="虎牙",天雷鼓鼓说剧
 https://lunbo.ottiptv.cc/huya/30277823
+#EXTINF:-1 tvg-name="TVB娱乐新闻" group-title="港澳台（需要代理）",TVB娱乐新闻
+http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
+#EXTINF:-1 tvg-name="无线新闻台" group-title="港澳台（需要代理）",无线新闻台
+http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 #EXTINF:-1 tvg-name="NOW新闻台" group-title="港澳台（需要代理）",NOW新闻台
 https://fast.hidns.vip/163189/now
 #EXTINF:-1 tvg-name="RTHK31" group-title="港澳台（需要代理）",RTHK31
@@ -1151,10 +1155,6 @@ http://38.64.72.148:80/hls/modn/list/4013/playlist.m3u8
 https://live.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-name="TVB星河" group-title="港澳台",TVB星河
 https://cdn3.indevs.in/stream/live/tvbxh/
-#EXTINF:-1 tvg-name="TVB娱乐新闻" group-title="港澳台",TVB娱乐新闻
-http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
-#EXTINF:-1 tvg-name="无线新闻台" group-title="港澳台",无线新闻台
-http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 #EXTINF:-1 tvg-name="TVB练习生" group-title="港澳台",TVB练习生
 https://lunbo.ottiptv.cc/huya/23865132
 #EXTINF:-1 tvg-name="虎牙八点档" group-title="虎牙",虎牙八点档
