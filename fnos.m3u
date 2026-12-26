@@ -3003,6 +3003,14 @@ https://lunbo.ottiptv.cc/huya/23358441
 http://103.38.82.178:5006/fengshows-chinese.flv?live=1
 #EXTINF:-1 tvg-name="TVB星河" group-title="港澳台",港澳台｜TVB星河
 https://cdn3.indevs.in/stream/live/tvbxh/
+#EXTINF:-1 tvg-name="翡翠台4K(字幕)" group-title="港澳台",港澳台｜翡翠台4K(字幕)
+http://cdn3.indevs.in/stream/tvb/fct4k/
+#EXTINF:-1 tvg-name="华丽翡翠台2" group-title="港澳台",港澳台｜华丽翡翠台2
+http://cdn3.indevs.in/stream/live/hlt/
+#EXTINF:-1 tvg-name="TVB星河2" group-title="港澳台",港澳台｜TVB星河2
+http://cdn3.indevs.in/stream/live/tvbxh/
+#EXTINF:-1 tvg-name="TVB华丽翡翠" group-title="港澳台",港澳台｜TVB华丽翡翠
+https://cdn3.indevs.in/stream/live/hlt/
 #EXTINF:-1 tvg-name="POPC" group-title="港澳台",港澳台｜POPC
 https://hrtv.118138.xyz/hr/UE9QQw.m3u8
 #EXTINF:-1 tvg-name="TVB经典台" group-title="港澳台",港澳台｜TVB经典台
@@ -3047,14 +3055,6 @@ https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
 https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
 #EXTINF:-1 tvg-name="壹电视" group-title="港澳台",港澳台｜壹电视
 https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
-#EXTINF:-1 tvg-name="翡翠台4K(字幕)" group-title="港澳台",港澳台｜翡翠台4K(字幕)
-http://cdn3.indevs.in/stream/tvb/fct4k/
-#EXTINF:-1 tvg-name="华丽翡翠台2" group-title="港澳台",港澳台｜华丽翡翠台2
-http://cdn3.indevs.in/stream/live/hlt/
-#EXTINF:-1 tvg-name="TVB星河2" group-title="港澳台",港澳台｜TVB星河2
-http://cdn3.indevs.in/stream/live/tvbxh/
-#EXTINF:-1 tvg-name="TVB华丽翡翠" group-title="港澳台",港澳台｜TVB华丽翡翠
-https://cdn3.indevs.in/stream/live/hlt/
 #EXTINF:-1 group-title="港澳台备用",港澳台备用｜HOY 77
 https://fast.hidns.vip/163189/hoy
 #EXTINF:-1 group-title="港澳台备用",港澳台备用｜Pet Club TV
