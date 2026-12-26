@@ -3055,6 +3055,40 @@ http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/2124829131?ticket=82747bf
 http://dwdm.myds.me:28881/usr/bin/src/stream/channelid/1298184103?ticket=568818969489da1a3523aed96880ba5a74ac34f1&profile=pass
 #EXTINF:-1 tvg-name="TVB星河3" group-title="港澳台",港澳台｜TVB星河3
 http://50.7.38.210:8072/Xinhe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="NOW华剧" group-title="港澳台",港澳台｜NOW华剧
+https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
+#EXTINF:-1 tvg-name="龙华偶像" group-title="港澳台",港澳台｜龙华偶像
+https://hrtv.118138.xyz/hr/6b6Z5Y2O5YG25YOP.m3u8
+#EXTINF:-1 tvg-name="HOY 77" group-title="港澳台",港澳台｜HOY 77
+https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
+#EXTINF:-1 tvg-name="NOW财经" group-title="港澳台",港澳台｜NOW财经
+https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
+#EXTINF:-1 tvg-name="中视精彩" group-title="港澳台",港澳台｜中视精彩
+https://hrtv.118138.xyz/hr/5Lit6KeG57K-5b2p.m3u8
+#EXTINF:-1 tvg-name="亚洲旅游" group-title="港澳台",港澳台｜亚洲旅游
+https://hrtv.118138.xyz/hr/5Lqa5rSy5peF5ri4.m3u8
+#EXTINF:-1 tvg-name="八大娱乐" group-title="港澳台",港澳台｜八大娱乐
+https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
+#EXTINF:-1 tvg-name="八大第一台" group-title="港澳台",港澳台｜八大第一台
+https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
+#EXTINF:-1 tvg-name="八大综合" group-title="港澳台",港澳台｜八大综合
+https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
+#EXTINF:-1 tvg-name="台视" group-title="港澳台",港澳台｜台视
+https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
+#EXTINF:-1 tvg-name="台视综合" group-title="港澳台",港澳台｜台视综合
+https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
+#EXTINF:-1 tvg-name="民视" group-title="港澳台",港澳台｜民视
+https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+#EXTINF:-1 tvg-name="民视第一台" group-title="港澳台",港澳台｜民视第一台
+https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+#EXTINF:-1 tvg-name="民视综艺" group-title="港澳台",港澳台｜民视综艺
+https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
+#EXTINF:-1 tvg-name="非凡商业" group-title="港澳台",港澳台｜非凡商业
+https://hrtv.118138.xyz/hr/6Z2e5Yeh5ZWG5Lia.m3u8
+#EXTINF:-1 tvg-name="龙华卡通" group-title="港澳台",港澳台｜龙华卡通
+https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
+#EXTINF:-1 tvg-name="龙华日韩" group-title="港澳台",港澳台｜龙华日韩
+https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
 #EXTINF:-1 group-title="港澳台备用",港澳台备用｜HOY 77
 https://fast.hidns.vip/163189/hoy
 #EXTINF:-1 group-title="港澳台备用",港澳台备用｜Pet Club TV
