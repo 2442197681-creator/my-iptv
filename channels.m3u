@@ -1521,6 +1521,38 @@ http://103.38.82.178:5009/live/1201181.m3u8
 http://103.38.82.178:5009/live/1201218.m3u8
 #EXTINF:-1 tvg-name="岭南戏曲" group-title="港澳台",岭南戏曲
 http://103.38.82.178:5006/proxy/gdtv-15.m3u8
+#EXTINF:-1 tvg-name="香港卫视" group-title="港澳台",香港卫视
+http://103.38.82.178:5006/proxy/hkstv-live.m3u8
+#EXTINF:-1 tvg-name="TVBE（备用）" group-title="港澳台",TVBE（备用）
+http://103.38.82.178:5009/live/1201204.m3u8
+#EXTINF:-1 tvg-name="HOY TV" group-title="港澳台",HOY TV
+http://103.38.82.178:5006/proxy/cp-3a48871c52562df3.m3u8
+#EXTINF:-1 tvg-name="TVB娱乐新闻（备用）" group-title="港澳台",TVB娱乐新闻（备用）
+http://103.38.82.178:5009/live/1201186.m3u8
+#EXTINF:-1 tvg-name="翡翠台（新加坡）" group-title="港澳台",翡翠台（新加坡）
+http://103.38.82.178:5009/live/1144304.m3u8
+#EXTINF:-1 tvg-name="TVB劇場" group-title="港澳台",TVB劇場
+http://103.38.82.178:5009/live/1144322.m3u8
+#EXTINF:-1 tvg-name="TVB娱乐新闻台" group-title="港澳台",TVB娱乐新闻台
+http://103.38.82.178:5006/proxy/cp-0deb8e5eb034b4da.m3u8
+#EXTINF:-1 tvg-name="Viu剧集" group-title="港澳台",Viu剧集
+http://103.38.82.178:5009/live/1321449.m3u8
+#EXTINF:-1 tvg-name="TVB星河（粤）" group-title="港澳台",TVB星河（粤）
+http://103.38.82.178:5009/live/1201205.m3u8
+#EXTINF:-1 tvg-name="TVB Plus" group-title="港澳台",TVB Plus
+http://103.38.82.178:5009/live/1144306.m3u8
+#EXTINF:-1 tvg-name="澳门Macau" group-title="港澳台",澳门Macau
+http://103.38.82.178:5009/live/1201215.m3u8
+#EXTINF:-1 tvg-name="澳门莲花" group-title="港澳台",澳门莲花
+http://103.38.82.178:5009/live/1201219.m3u8
+#EXTINF:-1 tvg-name="TVB煲劇" group-title="港澳台",TVB煲劇
+http://103.38.82.178:5009/live/1144321.m3u8
+#EXTINF:-1 tvg-name="凤凰香港（103）" group-title="港澳台",凤凰香港（103）
+http://103.38.82.178:5009/live/1201182.m3u8
+#EXTINF:-1 tvg-name="澳门体育" group-title="港澳台",澳门体育
+http://103.38.82.178:5009/live/1201217.m3u8
+#EXTINF:-1 tvg-name="HOY资讯台" group-title="港澳台",HOY资讯台
+http://103.38.82.178:5006/proxy/cp-3b70bde81093a4a6.m3u8
 #EXTINF:-1 tvg-name="虎牙八点档" group-title="虎牙",虎牙八点档
 https://lunbo.ottiptv.cc/huya/880261
 #EXTINF:-1 tvg-name="小迷糊" group-title="虎牙",小迷糊
