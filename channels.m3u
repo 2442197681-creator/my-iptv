@@ -1473,6 +1473,54 @@ http://120.198.84.146:9901/tsfile/live/1053_1.m3u8
 http://91.226.96.110:5555/TTV/index.m3u8
 #EXTINF:-1 tvg-name="年代新闻（freetv）" group-title="港澳台",年代新闻（freetv）
 http://50.7.38.210:8072/niandainews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="翡翠台（103）" group-title="港澳台",翡翠台（103）
+http://103.38.82.178:5006/proxy/cp-f68f2ef7e9c1839a.m3u8
+#EXTINF:-1 tvg-name="华丽翡翠台" group-title="港澳台",华丽翡翠台
+http://103.38.82.178:5006/proxy/cp-68c65dabab410f8a.m3u8
+#EXTINF:-1 tvg-name="翡翠北美台" group-title="港澳台",翡翠北美台
+http://103.38.82.178:5006/proxy/cp-ef839007634c3233.m3u8
+#EXTINF:-1 tvg-name="TVB新闻" group-title="港澳台",TVB新闻
+http://103.38.82.178:5006/proxy/cp-1657a9a5e56d33d2.m3u8
+#EXTINF:-1 tvg-name="明珠台（103）" group-title="港澳台",明珠台（103）
+http://103.38.82.178:5006/proxy/cp-91853067ecafcf83.m3u8
+#EXTINF:-1 tvg-name="TVB1（备用）" group-title="港澳台",TVB1（备用）
+http://103.38.82.178:5006/proxy/cp-03c67dd49a7a5a1e.m3u8
+#EXTINF:-1 tvg-name="无线新闻台" group-title="港澳台",无线新闻台
+http://103.38.82.178:5006/proxy/cp-184f50084dc96cca.m3u8
+#EXTINF:-1 tvg-name="NOW新闻台" group-title="港澳台",NOW新闻台
+http://103.38.82.178:5006/proxy/cp-26064b1c2c671487.m3u8
+#EXTINF:-1 tvg-name="RTHK31" group-title="港澳台",RTHK31
+http://103.38.82.178:5006/proxy/cp-0d555fe81c761e37.m3u8
+#EXTINF:-1 tvg-name="RTHK32" group-title="港澳台",RTHK32
+http://103.38.82.178:5006/proxy/cp-4dae6531b8cf2175.m3u8
+#EXTINF:-1 tvg-name="翡翠台（4K·103）" group-title="港澳台",翡翠台（4K·103）
+http://103.38.82.178:5009/live/1144302.m3u8
+#EXTINF:-1 tvg-name="翡翠台（103备用）" group-title="港澳台",翡翠台（103备用）
+http://103.38.82.178:5009/live/1144303.m3u8
+#EXTINF:-1 tvg-name="TVB星河（国）" group-title="港澳台",TVB星河（国）
+http://103.38.82.178:5009/live/1201206.m3u8
+#EXTINF:-1 tvg-name="TVB武侠（粤）" group-title="港澳台",TVB武侠（粤）
+http://103.38.82.178:5009/live/1201207.m3u8
+#EXTINF:-1 tvg-name="TVB武侠（国）" group-title="港澳台",TVB武侠（国）
+http://103.38.82.178:5009/live/1201208.m3u8
+#EXTINF:-1 tvg-name="TVB无线新闻（备用）" group-title="港澳台",TVB无线新闻（备用）
+http://103.38.82.178:5009/live/1201184.m3u8
+#EXTINF:-1 tvg-name="myTV TVB 18台" group-title="港澳台",myTV TVB 18台
+http://103.38.82.178:5009/live/1144316.m3u8
+#EXTINF:-1 tvg-name="ViuTV" group-title="港澳台",ViuTV
+http://103.38.82.178:5009/live/1201190.m3u8
+#EXTINF:-1 tvg-name="HOY76" group-title="港澳台",HOY76
+http://103.38.82.178:5009/live/1201192.m3u8
+#EXTINF:-1 tvg-name="RTHK32（备用）" group-title="港澳台",RTHK32（备用）
+http://103.38.82.178:5009/live/1201194.m3u8
+#EXTINF:-1 tvg-name="凤凰中文（备用）" group-title="港澳台",凤凰中文（备用）
+http://103.38.82.178:5009/live/1201180.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯（103）" group-title="港澳台",凤凰资讯（103）
+http://103.38.82.178:5009/live/1201181.m3u8
+#EXTINF:-1 tvg-name="澳门综艺" group-title="港澳台",澳门综艺
+http://103.38.82.178:5009/live/1201218.m3u8
+#EXTINF:-1 tvg-name="岭南戏曲" group-title="港澳台",岭南戏曲
+http://103.38.82.178:5006/proxy/gdtv-15.m3u8
 #EXTINF:-1 tvg-name="虎牙八点档" group-title="虎牙",虎牙八点档
 https://lunbo.ottiptv.cc/huya/880261
 #EXTINF:-1 tvg-name="小迷糊" group-title="虎牙",小迷糊
