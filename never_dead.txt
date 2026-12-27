@@ -5,3 +5,20 @@
 # 台名	分组	URL	加入日期	原因
 湖南卫视4K	4K	http://198.204.228.26/live/hnws4k.m3u8?ysp	2026-12-23	机房IP全路径0字节无响应，用户确认家宽可播
 东方卫视4K	4K	http://198.204.228.26/live/dfws4k.m3u8?ysp	2026-12-23	机房IP全路径0字节无响应，用户确认家宽可播
+CCTV4K	4K	http://172.31.203.136:8006/jscn/CCTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+CCTV16-4K	4K	http://172.31.203.136:8006/jscn/CCTV-16-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+北京卫视4K	4K	http://172.31.203.136:8006/jscn/BeiJingTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+广东卫视4K	4K	http://172.31.203.136:8006/jscn/GuangDongTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+深圳卫视4K	4K	http://172.31.203.136:8006/jscn/ShenZhenTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+江苏卫视4K	4K	http://172.31.203.136:8006/jscn/JiangSuTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+东方卫视4K	4K	http://172.31.203.136:8006/jscn/DongFangTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+湖南卫视4K	4K	http://172.31.203.136:8006/jscn/HuNanTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+浙江卫视4K	4K	http://172.31.203.136:8006/jscn/ZheJiangTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+山东卫视4K	4K	http://172.31.203.136:8006/jscn/ShanDongTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+四川卫视4K	4K	http://172.31.203.136:8006/jscn/SiChuanTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+天津卫视4K	4K	http://172.31.203.136:8006/jscn/TianJinTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+江西卫视4K	4K	http://172.31.203.136:8006/jscn/JiangXiTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+辽宁卫视4K	4K	http://172.31.203.136:8006/jscn/LiaoNingTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+贵州卫视4K	4K	http://172.31.203.136:8006/jscn/GuiZhouTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+重庆卫视4K	4K	http://172.31.203.136:8006/jscn/ChongQingTV-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
+多彩文体4K	4K	http://172.31.203.136:8006/jscn/HuanXiaoJuChang-4K.m3u8	2026-12-27	172.31.203.136 envoy 上游 503（upstream connect error），机房测不到，待家宽验证
