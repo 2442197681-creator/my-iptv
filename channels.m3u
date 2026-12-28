@@ -1153,8 +1153,6 @@ http://38.64.72.148:80/hls/modn/list/4009/playlist.m3u8
 http://38.64.72.148:80/hls/modn/list/4013/playlist.m3u8
 #EXTINF:-1 tvg-name="台视新闻台" group-title="港澳台（需要代理）",台视新闻台
 https://live.wcetv.com/hls/master-ttvnews.m3u8
-#EXTINF:-1 tvg-name="翡翠台（4K）" group-title="港澳台",翡翠台（4K）
-http://103.38.82.178:5006/proxy/cp-9c3d19b7d6366060.m3u8
 #EXTINF:-1 tvg-name="明珠台" group-title="港澳台",明珠台
 http://112.92.129.96:9898/hls/110/index.m3u8
 #EXTINF:-1 tvg-name="龙华经典" group-title="港澳台",龙华经典
