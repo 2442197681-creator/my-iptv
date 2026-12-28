@@ -3103,6 +3103,8 @@ http://103.38.82.178:5006/proxy/cp-0deb8e5eb034b4da.m3u8
 http://103.38.82.178:5009/live/1201182.m3u8
 #EXTINF:-1 tvg-name="HOY资讯台" group-title="港澳台",港澳台｜HOY资讯台
 http://103.38.82.178:5006/proxy/cp-3b70bde81093a4a6.m3u8
+#EXTINF:-1 tvg-name="壹电视电影" group-title="港澳台",港澳台｜壹电视电影
+https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
 #EXTINF:-1 group-title="港澳台备用",港澳台备用｜HOY 77
 https://fast.hidns.vip/163189/hoy
 #EXTINF:-1 group-title="港澳台备用",港澳台备用｜Pet Club TV
