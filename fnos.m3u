@@ -3259,6 +3259,8 @@ http://103.38.82.178:5009/live/1201219.m3u8
 http://103.38.82.178:5009/live/1144321.m3u8
 #EXTINF:-1 tvg-name="澳门体育" group-title="港澳台备用",港澳台备用｜澳门体育
 http://103.38.82.178:5009/live/1201217.m3u8
+#EXTINF:-1 tvg-name="东森电影（yyt）" group-title="港澳台备用",港澳台备用｜东森电影（yyt）
+http://6527a734-zbpull3.cn-yyt.com/live/7CsLbzLJ3hzjsTHBIOPbs7DEZbgP9HUFiH2byrsTyTMOoECNyQqG3HvCE2jyfn.flv
 #EXTINF:-1 tvg-name="杰克动漫" group-title="动漫",动漫｜杰克动漫
 https://lunbo.ottiptv.cc/huya/19757963
 #EXTINF:-1 tvg-name="乔我说动漫频道" group-title="动漫",动漫｜乔我说动漫频道
