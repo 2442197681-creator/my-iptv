@@ -239,6 +239,8 @@ https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/relay/gdy-2851-2577.m3u8
 https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/relay/gdy-2201-2593.m3u8
 #EXTINF:-1 tvg-name="BRTV影视" group-title="轮播",BRTV影视
 https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/proxy/beijing-tv-ys.m3u8
+#EXTINF:-1 tvg-name="BRTV影视（备用）" group-title="轮播",BRTV影视（备用）
+http://zita.zhuzhuali.xyz:4022/udp/228.1.1.190:8000
 #EXTINF:-1 tvg-name="BRTV财经" group-title="新闻",BRTV财经
 https://tvm3u.zdgxy888.top/u/iHCCQNjM1tH5EkxUyOiaQq1n/proxy/beijing-tv-cj.m3u8
 #EXTINF:-1 tvg-name="BRTV新闻" group-title="新闻",BRTV新闻
